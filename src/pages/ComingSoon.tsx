@@ -101,7 +101,7 @@ const ComingSoon = () => {
             © {new Date().getFullYear()} All Rights Reserved.
           </p>
           <p className="mt-2 text-xs text-stone-600">
-            Made with care. Coming soon!
+            Made with care. Coming soon !
           </p>
         </div>
       </div>
