@@ -30,7 +30,7 @@ export default function Navbar() {
 
           {/* Desktop Navigation */}
           <nav className="hidden h-full items-center gap-8 lg:flex">
-            {navigation.map((item, index) => (
+            {navigation.map((item) => (
               <NavLink
                 key={item.path}
                 to={item.path}

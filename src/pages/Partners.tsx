@@ -9,9 +9,7 @@ import {
   Package,
   ShieldCheck,
   Handshake,
-  Network,
   Building2,
-  Mail,
   MapPin,
   CheckCircle2,
   Users,
@@ -74,26 +72,7 @@ const partnerCategories = [
   },
 ];
 
-const partnerBenefits = [
-  {
-    title: "Transparent Communication",
-    description:
-      "Clear updates, responsive coordination and honest communication throughout every shipment.",
-    icon: Mail,
-  },
-  {
-    title: "Reliable Coordination",
-    description:
-      "A practical approach to working together, managing milestones and addressing shipment requirements.",
-    icon: Network,
-  },
-  {
-    title: "Long-Term Relationships",
-    description:
-      "We value consistent performance, fair commercial practices and partnerships built on trust.",
-    icon: Handshake,
-  },
-];
+
 
 const tradeLanes = [
   {
