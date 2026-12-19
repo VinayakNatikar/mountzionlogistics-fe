@@ -70,6 +70,7 @@ const leaders = [
   {
     name: "Uttam Shetty",
     role: "Managing Director",
+    image: "/images/uttam-shetty.png",
     description:
       "Uttam Shetty is an accomplished logistics and operations professional with over 12 years of industry experience across India, Qatar and the United Arab Emirates.",
     paragraphs: [
@@ -163,13 +164,12 @@ export default function OurStory() {
 
             <div className="mt-6 space-y-4 text-sm leading-7 text-gray-600 sm:text-base sm:leading-8">
               <p>
-                Mount Zion Logistics began with a
-                straightforward observation, drawn from more than a decade of
-                working inside the logistics industry across three countries:
-                most shipping problems are not caused by ships. They are caused
-                by communication — a document raised incorrectly, a cut-off
-                nobody flagged, a cost nobody mentioned, a phone call nobody
-                returned.
+                Mount Zion Logistics began with a straightforward observation,
+                drawn from more than a decade of working inside the logistics
+                industry across three countries: most shipping problems are not
+                caused by ships. They are caused by communication — a document
+                raised incorrectly, a cut-off nobody flagged, a cost nobody
+                mentioned, a phone call nobody returned.
               </p>
 
               <p>
@@ -422,7 +422,7 @@ export default function OurStory() {
       </section>
 
       {/* LEADERSHIP */}
-      <section
+      {/* <section
         id="leadership"
         className="scroll-mt-24 px-5 py-16 sm:px-8 lg:py-20"
       >
@@ -498,6 +498,149 @@ export default function OurStory() {
                 </div>
               </article>
             ))}
+          </div>
+        </div>
+      </section> */}
+
+      {/* LEADERSHIP */}
+      <section
+        id="leadership"
+        className="scroll-mt-24 bg-gray-50 px-5 py-16 sm:px-8 lg:py-24"
+      >
+        <div className="mx-auto max-w-7xl">
+          <div className="mb-12 flex flex-col justify-between gap-5 md:flex-row md:items-end">
+            <div>
+              <p className="text-xs font-extrabold uppercase tracking-[0.25em] text-[#C8102E]">
+                The People Behind Mount Zion
+              </p>
+              <h2 className="mt-3 text-3xl font-extrabold text-[#0B223D] sm:text-4xl lg:text-5xl">
+                Leadership That Moves Us Forward.
+              </h2>
+            </div>
+
+            <p className="max-w-md text-sm leading-7 text-gray-600">
+              Experienced leadership, international industry knowledge and a
+              commitment to building dependable logistics partnerships.
+            </p>
+          </div>
+
+          {/* MANAGING DIRECTOR */}
+          <div className="grid overflow-hidden bg-[#0B223D] shadow-xl lg:grid-cols-[0.85fr_1.15fr]">
+            {/* IMAGE */}
+            <div className="relative min-h-[350px] overflow-hidden sm:min-h-[480px]">
+              <img
+                src="/images/uttam-shetty.png"
+                alt="Uttam Shetty - Managing Director"
+                className="absolute inset-0 h-full w-full object-cover object-center"
+                loading="lazy"
+              />
+
+              <div className="absolute inset-0 bg-gradient-to-t from-[#0B223D]/70 via-transparent to-transparent" />
+
+              <div className="absolute bottom-6 left-6">
+                <span className="inline-block bg-[#C8102E] px-4 py-2 text-[10px] font-bold uppercase tracking-[0.2em] text-white">
+                  Company Leadership
+                </span>
+              </div>
+            </div>
+
+            {/* CONTENT */}
+            <div className="flex flex-col justify-center p-7 text-white sm:p-10 lg:p-12">
+              <p className="text-xs font-bold uppercase tracking-[0.25em] text-[#D6B342]">
+                Managing Director
+              </p>
+
+              <h3 className="mt-3 text-3xl font-extrabold sm:text-4xl">
+                Uttam Shetty
+              </h3>
+
+              <div className="mt-5 h-1 w-16 bg-[#C8102E]" />
+
+              <p className="mt-6 text-sm font-semibold leading-7 text-gray-100">
+                {leaders[0].description}
+              </p>
+
+              <div className="mt-5 space-y-3 text-sm leading-7 text-gray-300">
+                {leaders[0].paragraphs.map((paragraph) => (
+                  <p key={paragraph}>{paragraph}</p>
+                ))}
+              </div>
+
+              <div className="mt-8 border-t border-white/15 pt-6">
+                <h4 className="text-xs font-extrabold uppercase tracking-[0.18em] text-[#D6B342]">
+                  Areas of Expertise
+                </h4>
+
+                <div className="mt-5 grid gap-x-5 gap-y-3 sm:grid-cols-2">
+                  {leaders[0].expertise.map((item) => (
+                    <div key={item} className="flex items-start gap-2">
+                      <CheckCircle2
+                        size={16}
+                        className="mt-1 shrink-0 text-[#D6B342]"
+                      />
+                      <span className="text-xs leading-5 text-gray-200">
+                        {item}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* CEO PROFILE */}
+          <div className="mt-8 grid overflow-hidden border border-gray-200 bg-white shadow-sm md:grid-cols-[260px_1fr]">
+            {/* CEO INTRODUCTION */}
+            <div className="relative flex flex-col justify-center bg-[#181818] p-7 text-white sm:p-9">
+              <div className="absolute right-0 top-0 h-full w-1 bg-[#C8102E]" />
+
+              <div className="flex h-20 w-20 items-center justify-center rounded-full border border-white/20 bg-white/10 text-2xl font-extrabold text-white">
+                MN
+              </div>
+
+              <p className="mt-6 text-[10px] font-bold uppercase tracking-[0.2em] text-red-400">
+                Executive Leadership
+              </p>
+
+              <h3 className="mt-3 text-2xl font-extrabold">Ms. Nandini</h3>
+
+              <p className="mt-2 text-sm text-gray-300">
+                Chief Executive Officer (CEO)
+              </p>
+            </div>
+
+            {/* CEO DETAILS */}
+            <div className="p-7 sm:p-9">
+              <p className="text-sm font-semibold leading-7 text-gray-900">
+                {leaders[1].description}
+              </p>
+
+              <div className="mt-4 space-y-3 text-sm leading-7 text-gray-600">
+                {leaders[1].paragraphs.map((paragraph) => (
+                  <p key={paragraph}>{paragraph}</p>
+                ))}
+              </div>
+
+              <div className="mt-7 border-t border-gray-200 pt-6">
+                <h4 className="text-xs font-extrabold uppercase tracking-[0.18em] text-[#0B223D]">
+                  Areas of Expertise
+                </h4>
+
+                <div className="mt-5 grid gap-x-6 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
+                  {leaders[1].expertise.map((item) => (
+                    <div key={item} className="flex items-start gap-2">
+                      <CheckCircle2
+                        size={16}
+                        className="mt-1 shrink-0 text-[#C8102E]"
+                      />
+                      <span className="text-xs leading-5 text-gray-600">
+                        {item}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
