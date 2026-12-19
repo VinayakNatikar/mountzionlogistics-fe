@@ -406,9 +406,7 @@ export default function Home() {
                       <Icon size={22} strokeWidth={1.7} />
                     </div>
 
-                    <span className="text-xs font-bold tracking-widest text-gray-300 group-hover:text-[#C8102E]">
-                      {service.number}
-                    </span>
+                 
                   </div>
 
                   <h3 className="mt-6 text-base font-bold text-[#252525]">
@@ -475,9 +473,9 @@ export default function Home() {
                   </div>
 
                   <div>
-                    <span className="text-[10px] font-bold tracking-widest text-[#C8102E]">
+                    {/* <span className="text-[10px] font-bold tracking-widest text-[#C8102E]">
                       0{index + 1}
-                    </span>
+                    </span> */}
 
                     <h3 className="mt-1 text-sm font-bold text-[#252525]">
                       {item.title}
@@ -538,9 +536,7 @@ export default function Home() {
                         <Icon size={20} />
                       </div>
 
-                      <span className="text-2xl font-bold text-gray-200">
-                        {step.number}
-                      </span>
+                 
                     </div>
 
                     <h3 className="mt-6 text-sm font-bold text-[#252525]">
