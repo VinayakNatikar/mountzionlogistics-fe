@@ -627,7 +627,6 @@ import {
   Plane,
   FileCheck,
   Package,
-  Clock3,
   CheckCircle2,
   Globe2,
   Phone,
