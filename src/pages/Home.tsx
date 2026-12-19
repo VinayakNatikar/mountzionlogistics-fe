@@ -312,8 +312,8 @@ export default function Home() {
 
             <p className="mt-5 text-sm leading-7 text-gray-600">
               Moving cargo across borders should be straightforward. At Mount
-              Zion Logistics, we work to make international
-              shipping more transparent, coordinated and dependable.
+              Zion Logistics, we work to make international shipping more
+              transparent, coordinated and dependable.
             </p>
 
             <p className="mt-4 text-sm leading-7 text-gray-500">
@@ -405,8 +405,6 @@ export default function Home() {
                     <div className="flex h-11 w-11 items-center justify-center bg-[#FCECEF] text-[#C8102E] transition group-hover:bg-[#C8102E] group-hover:text-white">
                       <Icon size={22} strokeWidth={1.7} />
                     </div>
-
-                 
                   </div>
 
                   <h3 className="mt-6 text-base font-bold text-[#252525]">
@@ -463,7 +461,7 @@ export default function Home() {
           </div>
 
           <div className="mt-12 grid gap-x-10 gap-y-9 sm:grid-cols-2 lg:grid-cols-3">
-            {advantages.map((item, index) => {
+            {advantages.map((item) => {
               const Icon = item.icon;
 
               return (
@@ -535,8 +533,6 @@ export default function Home() {
                       <div className="flex h-10 w-10 items-center justify-center bg-[#FCECEF] text-[#C8102E]">
                         <Icon size={20} />
                       </div>
-
-                 
                     </div>
 
                     <h3 className="mt-6 text-sm font-bold text-[#252525]">
