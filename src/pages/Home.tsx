@@ -562,29 +562,43 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="mt-12 grid gap-x-10 gap-y-9 sm:grid-cols-2 lg:grid-cols-3">
+   
+
+          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {advantages.map((item) => {
               const Icon = item.icon;
 
               return (
-                <div key={item.title} className="group flex gap-4">
-                  <div className="flex h-11 w-11 shrink-0 items-center justify-center bg-white text-[#C8102E] transition group-hover:bg-[#C8102E] group-hover:text-white">
-                    <Icon size={21} strokeWidth={1.7} />
+                <div
+                  key={item.title}
+                  className="group relative overflow-hidden border border-gray-200 bg-white p-6 transition-all duration-500 hover:-translate-y-1 hover:border-[#C8102E]/40 hover:shadow-[0_12px_30px_rgba(0,0,0,0.06)] sm:p-7"
+                >
+                  {/* Number and Icon */}
+                  <div className="flex items-center justify-between">
+              
+
+                    <div className="flex h-12 w-12 items-center justify-center bg-[#C8102E]/[0.07] transition-all duration-500 group-hover:bg-[#C8102E] ">
+                      <Icon
+                        size={22}
+                        strokeWidth={1.7}
+                        className="text-[#C8102E] transition-colors duration-500 group-hover:text-white"
+                      />
+                    </div>
                   </div>
 
-                  <div>
-                    {/* <span className="text-[10px] font-bold tracking-widest text-[#C8102E]">
-                      0{index + 1}
-                    </span> */}
-
-                    <h3 className="mt-1 text-sm font-bold text-[#252525]">
+                  {/* Content */}
+                  <div className="mt-7">
+                    <h3 className="text-base font-bold text-[#252525] transition-colors duration-300 group-hover:text-[#C8102E]">
                       {item.title}
                     </h3>
 
-                    <p className="mt-2 text-xs leading-6 text-gray-500">
+                    <p className="mt-3 text-sm leading-7 text-gray-500">
                       {item.description}
                     </p>
                   </div>
+
+                  {/* Bottom Accent */}
+                  <div className="absolute bottom-0 left-0 h-[3px] w-0 bg-[#C8102E] transition-all duration-500 group-hover:w-full" />
                 </div>
               );
             })}
@@ -691,8 +705,6 @@ export default function Home() {
                         className="!text-[#C8102E] transition-all duration-500 group-hover:!text-white"
                       />
                     </div>
-
-            
                   </div>
 
                   {/* Industry Name */}
