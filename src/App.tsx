@@ -9,10 +9,12 @@ import Careers from "./pages/Careers";
 import Expertise from "./pages/Expertise";
 import Partners from "./pages/Partners";
 import Contact from "./pages/Contact";
+import ScrollToTop from "./components/ScrollToTop";
 
 function App() {
   return (
     <div className="flex min-h-screen flex-col">
+      <ScrollToTop />
       <Navbar />
 
       <main className="flex-1">
