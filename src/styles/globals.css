@@ -1,32 +1,269 @@
-/* @import "tailwindcss";
-
-html,
-body,
-#root {
-    height: 100%;
-}
-
-body {
-    margin: 0;
-} */
-
-
-
-
 @import "tailwindcss";
 
-html,
-body,
-#root {
-    height: 100%;
+/* =====================================
+   MOUNT ZION - INDUSTRIAL THEME
+===================================== */
+
+:root {
+    --color-primary: #263238;
+    --color-secondary: #D97736;
+    --color-accent: #B0BEC5;
+
+    --color-background: #ECEFF1;
+    --color-background-alt: #E2E7EA;
+
+    --color-surface: #FFFFFF;
+    --color-surface-soft: #F5F7F8;
+
+    --color-text: #263238;
+    --color-text-muted: #607078;
+    --color-border: #D5DDE1;
 }
 
 html {
+    scroll-behavior: smooth;
     font-size: 18px;
+}
+
+html,
+body,
+#root {
+    min-height: 100%;
 }
 
 body {
     margin: 0;
+    color: var(--color-text);
+    background: var(--color-background);
     font-size: 1rem;
-    line-height: 1.6;
+    line-height: 1.65;
+}
+
+main {
+    background: var(--color-background);
+}
+
+/* =====================================
+   SECTION BACKGROUNDS
+===================================== */
+
+main>section {
+    position: relative;
+    isolation: isolate;
+}
+
+main>section:nth-child(even) {
+    background-color: var(--color-background);
+}
+
+main>section:nth-child(odd):not(:first-child) {
+    background-color: var(--color-background-alt);
+}
+
+/* Dark sections remain dark */
+.bg-[#181818],
+.bg-[#263238] {
+    background-color: var(--color-primary) !important;
+}
+
+/* Hero */
+main>section:first-child {
+    background-color: var(--color-primary);
+}
+
+/* =====================================
+   CARDS
+===================================== */
+
+.bg-white {
+    background-color: var(--color-surface) !important;
+}
+
+.bg-gray-50 {
+    background-color: var(--color-background-alt) !important;
+}
+
+.border-gray-100,
+.border-gray-200,
+.border-gray-300 {
+    border-color: var(--color-border);
+}
+
+/* =====================================
+   TYPOGRAPHY
+===================================== */
+
+.text-gray-500,
+.text-gray-600,
+.text-gray-700 {
+    color: var(--color-text-muted);
+}
+
+/* =====================================
+   INDUSTRIAL THEME UTILITIES
+===================================== */
+
+.bg-theme-primary {
+    background-color: var(--color-primary);
+}
+
+.bg-theme-secondary {
+    background-color: var(--color-secondary);
+}
+
+.bg-theme {
+    background-color: var(--color-background);
+}
+
+.bg-theme-soft {
+    background-color: var(--color-surface-soft);
+}
+
+.text-theme-primary {
+    color: var(--color-primary);
+}
+
+.text-theme-secondary {
+    color: var(--color-secondary);
+}
+
+.border-theme {
+    border-color: var(--color-border);
+}
+
+/* =====================================
+   INTERACTIONS
+===================================== */
+
+a,
+button {
+    transition: all 0.25s ease;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* Orange accent */
+::selection {
+    color: #FFFFFF;
+    background: var(--color-secondary);
+}
+
+/* =====================================
+   TRUCK ANIMATION
+===================================== */
+
+.hero-truck-track {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    z-index: 20;
+    width: 100%;
+    height: 0;
+    overflow: visible;
+    pointer-events: none;
+}
+
+.hero-truck-image {
+    position: absolute;
+    z-index: 2;
+    bottom: -65px;
+    left: 0;
+    display: block;
+    width: clamp(240px, 30vw, 430px);
+    max-width: none;
+    height: auto;
+    object-fit: contain;
+    opacity: 1;
+    filter: drop-shadow(0 8px 10px rgba(0, 0, 0, 0.4));
+    animation: truck-drive 20s linear infinite;
+    will-change: transform;
+    user-select: none;
+}
+
+@keyframes truck-drive {
+    from {
+        transform: translateX(-110%);
+    }
+
+    to {
+        transform: translateX(110vw);
+    }
+}
+
+/* ROAD */
+
+.hero-road {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 30px;
+    z-index: 1;
+    background: linear-gradient(to bottom,
+            rgba(15, 20, 23, 0.2),
+            rgba(10, 14, 16, 0.8));
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.hero-road-dashes {
+    position: absolute;
+    top: 13px;
+    left: 0;
+    width: 200%;
+    height: 2px;
+    background: repeating-linear-gradient(90deg,
+            transparent 0 45px,
+            rgba(255, 255, 255, 0.7) 45px 95px,
+            transparent 95px 155px);
+    animation: road-move 1.8s linear infinite;
+}
+
+@keyframes road-move {
+    to {
+        transform: translateX(-155px);
+    }
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+    .hero-truck-image {
+        width: 300px;
+        bottom: -65px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 640px) {
+    html {
+        font-size: 16px;
+    }
+
+    .hero-truck-image {
+        width: 190px;
+        bottom: -45px;
+        animation-duration: 16s;
+    }
+
+    .hero-road {
+        height: 25px;
+    }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .hero-truck-image,
+    .hero-road-dashes {
+        animation: none;
+    }
+
+    .hero-truck-image {
+        left: 10px;
+        transform: none;
+    }
 }

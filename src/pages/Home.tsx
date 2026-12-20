@@ -187,7 +187,7 @@ export default function Home() {
   return (
     <main className="overflow-hidden bg-white text-[#252525]">
       {/* HERO */}
-      <section className="relative flex min-h-[540px] items-center overflow-hidden bg-[#202020] sm:min-h-[590px] lg:min-h-[620px]">
+      {/* <section className="relative flex min-h-[540px] items-center overflow-hidden bg-[#202020] sm:min-h-[590px] lg:min-h-[620px]">
         <div
           className="absolute inset-0 bg-cover bg-center"
           style={{
@@ -207,9 +207,9 @@ export default function Home() {
             </div>
 
             <h1 className="max-w-3xl text-4xl font-bold leading-[1.12] tracking-tight text-white sm:text-5xl lg:text-6xl">
-              Moving Your Business
+              Connecting Business
               <br />
-              Beyond <span className="text-[#E43B50]">Borders.</span>
+              Delivering <span className="text-[#E43B50]">Trust</span>
             </h1>
 
             <p className="mt-6 max-w-xl text-sm leading-7 text-white/75 sm:text-base sm:leading-8">
@@ -265,6 +265,108 @@ export default function Home() {
               </div>
             </div>
           </div>
+        </div>
+      </section> */}
+
+      {/* HERO */}
+
+      <section className="relative flex min-h-[540px] items-center overflow-hidden bg-[#263238] sm:min-h-[590px] lg:min-h-[620px]">
+        {/* HERO BACKGROUND */}
+        <div
+          className="absolute inset-0 bg-cover bg-center"
+          style={{
+            backgroundImage: "url('/images/logistics-hero.jpg')",
+          }}
+        />
+
+        {/* DARK OVERLAY */}
+        <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/65 to-black/25" />
+
+        {/* HERO CONTENT */}
+        <div className="relative z-10 mx-auto w-full max-w-7xl px-5 pt-20 pb-40 sm:px-8 sm:pb-44 lg:px-10">
+          <div className="max-w-3xl">
+            <div className="mb-6 flex items-center gap-3">
+              <span className="h-[2px] w-8 bg-[#D97736]" />
+              <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-white/80 sm:text-xs">
+                Mount Zion Logistics
+              </span>
+            </div>
+
+            <h1 className="max-w-3xl text-4xl font-bold leading-[1.12] tracking-tight text-white sm:text-5xl lg:text-6xl">
+              Connecting Business
+              <br />
+              Delivering <span className="text-[#D97736]">Trust</span>
+            </h1>
+
+            <p className="mt-6 max-w-xl text-sm leading-7 text-white/75 sm:text-base sm:leading-8">
+              International freight forwarding and supply chain solutions built
+              around reliability, transparency and real industry experience.
+              From your first enquiry to final delivery, we keep your cargo
+              moving.
+            </p>
+
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+              <Link
+                to="/contact"
+                className="group inline-flex items-center justify-center gap-3 bg-[#D97736] px-6 py-3.5 text-xs font-bold text-white transition hover:bg-white hover:text-[#263238]"
+              >
+                Get a Free Quote
+                <ArrowUpRight
+                  size={17}
+                  className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"
+                />
+              </Link>
+
+              <Link
+                to="/expertise"
+                className="inline-flex items-center justify-center gap-3 border border-white/50 px-6 py-3.5 text-xs font-bold text-white transition hover:border-white hover:bg-white hover:text-[#263238]"
+              >
+                Explore Our Services
+                <ArrowRight size={16} />
+              </Link>
+            </div>
+
+            <div className="mt-12 grid max-w-lg grid-cols-3 border-t border-white/25 pt-6">
+              <div>
+                <p className="text-2xl font-bold text-white sm:text-3xl">12+</p>
+                <p className="mt-1.5 text-[9px] font-semibold uppercase tracking-wider text-white/60 sm:text-[10px]">
+                  Years Experience
+                </p>
+              </div>
+
+              <div className="border-l border-white/25 pl-4 sm:pl-7">
+                <p className="text-2xl font-bold text-white sm:text-3xl">
+                  5,000+
+                </p>
+                <p className="mt-1.5 text-[9px] font-semibold uppercase tracking-wider text-white/60 sm:text-[10px]">
+                  Shipments
+                </p>
+              </div>
+
+              <div className="border-l border-white/25 pl-4 sm:pl-7">
+                <p className="text-2xl font-bold text-white sm:text-3xl">20+</p>
+                <p className="mt-1.5 text-[9px] font-semibold uppercase tracking-wider text-white/60 sm:text-[10px]">
+                  Countries
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* ANIMATED TRANSPORT TRUCK */}
+        <div className="hero-truck-track" aria-hidden="true">
+          {/* ROAD */}
+          <div className="hero-road">
+            <div className="hero-road-dashes" />
+          </div>
+
+          {/* TRUCK IMAGE */}
+          <img
+            src="/images/logistics-truck.png"
+            alt=""
+            className="hero-truck-image"
+            draggable="false"
+          />
         </div>
       </section>
 
