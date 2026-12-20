@@ -674,7 +674,7 @@ export default function Home() {
           </div>
 
           <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-5">
-            {industries.map((industry, index) => {
+            {industries.map((industry) => {
               const Icon = industry.icon;
 
               return (
@@ -692,9 +692,7 @@ export default function Home() {
                       />
                     </div>
 
-                    {/* <span className="text-[11px] font-bold tracking-widest text-gray-300">
-                      {String(index + 1).padStart(2, "0")}
-                    </span> */}
+            
                   </div>
 
                   {/* Industry Name */}

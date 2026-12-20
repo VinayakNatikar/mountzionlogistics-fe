@@ -242,7 +242,7 @@ export default function OurStory() {
           </div>
 
           <div className="mt-10 grid gap-5 md:grid-cols-3">
-            {companyFeatures.map((item, index) => {
+            {companyFeatures.map((item) => {
               const Icon = item.icon;
 
               return (
@@ -253,8 +253,6 @@ export default function OurStory() {
                   <div className="flex h-12 w-12 items-center justify-center bg-red-50 text-[#C8102E] transition group-hover:bg-[#C8102E] group-hover:text-white">
                     <Icon size={25} />
                   </div>
-
-             
 
                   <h3 className="mt-2 text-lg font-bold text-gray-900">
                     {item.title}
@@ -368,7 +366,6 @@ export default function OurStory() {
           <div className="mt-12 grid gap-7 lg:grid-cols-2">
             {/* VISION */}
             <article className="group relative overflow-hidden border border-gray-200 bg-white p-7 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-[#D6B342] hover:shadow-xl sm:p-10">
-           
               <div className="relative z-10 flex h-16 w-16 items-center justify-center bg-[#0B223D] text-white transition duration-300 group-hover:bg-[#C8102E]">
                 <Eye size={30} strokeWidth={1.7} />
               </div>
@@ -400,8 +397,6 @@ export default function OurStory() {
 
             {/* MISSION */}
             <article className="group relative overflow-hidden border border-gray-200 bg-white p-7 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-[#D6B342] hover:shadow-xl sm:p-10">
-           
-
               <div className="relative z-10 flex h-16 w-16 items-center justify-center bg-[#C8102E] text-white transition duration-300 group-hover:bg-[#0B223D]">
                 <Target size={30} strokeWidth={1.7} />
               </div>
@@ -447,7 +442,7 @@ export default function OurStory() {
           </div>
 
           <div className="space-y-4">
-            {commitments.map((commitment, index) => (
+            {commitments.map((commitment) => (
               <div
                 key={commitment}
                 className="flex items-start gap-3 border-b border-gray-100 pb-4 last:border-0"
@@ -457,10 +452,7 @@ export default function OurStory() {
                   className="mt-1 shrink-0 text-[#C8102E]"
                 />
 
-                <p className="text-sm leading-7 text-gray-600">
-               
-                  {commitment}
-                </p>
+                <p className="text-sm leading-7 text-gray-600">{commitment}</p>
               </div>
             ))}
           </div>
@@ -478,7 +470,7 @@ export default function OurStory() {
           />
 
           <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {values.map((value, index) => {
+            {values.map((value) => {
               const Icon = value.icon;
 
               return (
@@ -490,8 +482,6 @@ export default function OurStory() {
                     <div className="flex h-12 w-12 items-center justify-center bg-red-50 text-[#C8102E] transition group-hover:bg-[#C8102E] group-hover:text-white">
                       <Icon size={24} />
                     </div>
-
-               
                   </div>
 
                   <h3 className="mt-5 text-lg font-bold text-gray-900">
@@ -508,8 +498,6 @@ export default function OurStory() {
         </div>
       </section>
 
-    
-
       {/* LEADERSHIP */}
       <section
         id="leadership"
@@ -525,8 +513,6 @@ export default function OurStory() {
                 Leadership That Moves Us Forward.
               </h2>
             </div>
-
-        
           </div>
           {/* MANAGING DIRECTOR */}
           <div className="grid overflow-hidden bg-[#0B223D] shadow-xl lg:grid-cols-[0.85fr_1.15fr]">
@@ -540,8 +526,6 @@ export default function OurStory() {
               />
 
               <div className="absolute inset-0 bg-gradient-to-t from-[#0B223D]/70 via-transparent to-transparent" />
-
-        
             </div>
 
             {/* CONTENT */}
@@ -587,14 +571,12 @@ export default function OurStory() {
               </div>
             </div>
           </div>
-       
+
           {/* CEO PROFILE */}
           <div className="mt-8 grid overflow-hidden bg-[#0B223D] shadow-xl md:grid-cols-[260px_1fr]">
             {/* CEO INTRODUCTION */}
             <div className="relative flex flex-col justify-center overflow-hidden border-b border-white/10 p-7 text-white sm:p-9 md:border-b-0 md:border-r md:border-white/10">
               <div className="absolute right-0 top-0 h-full w-1 bg-[#C8102E]" />
-
-          
 
               {/* <div className="relative z-10 flex h-20 w-20 items-center justify-center rounded-full border border-white/20 bg-white/10 text-2xl font-extrabold text-white">
                 MN
@@ -648,7 +630,6 @@ export default function OurStory() {
               </div>
             </div>
           </div>
-        
         </div>
       </section>
 
@@ -698,5 +679,3 @@ export default function OurStory() {
     </main>
   );
 }
-
-
