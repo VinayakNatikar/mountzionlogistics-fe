@@ -287,7 +287,7 @@ export default function OurStory() {
       </section>
 
       {/* VISION AND MISSION */}
-      <section className="bg-[#181818] px-5 py-16 sm:px-8 lg:py-20">
+      {/* <section className="bg-[#181818] px-5 py-16 sm:px-8 lg:py-20">
         <div className="mx-auto max-w-7xl">
           <SectionHeading
             eyebrow="Our Direction"
@@ -340,6 +340,104 @@ export default function OurStory() {
                 complete confidence.
               </p>
             </div>
+          </div>
+        </div>
+      </section> */}
+
+      {/* VISION AND MISSION */}
+      <section className="relative overflow-hidden bg-[#F5F7FA] px-5 py-20 sm:px-8 lg:py-24">
+        <div className="pointer-events-none absolute -right-20 -top-20 h-72 w-72 rounded-full border border-[#0B223D]/[0.05]" />
+        <div className="pointer-events-none absolute -bottom-20 -left-20 h-72 w-72 rounded-full border border-[#C8102E]/[0.05]" />
+
+        <div className="relative mx-auto max-w-7xl">
+          <div className="mx-auto max-w-3xl text-center">
+            <p className="text-xs font-extrabold uppercase tracking-[0.25em] text-[#C8102E]">
+              Our Direction
+            </p>
+
+            <h2 className="mt-3 text-3xl font-extrabold leading-tight text-[#0B223D] sm:text-4xl lg:text-5xl">
+              Vision & Mission
+            </h2>
+
+            <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-gray-600 sm:text-base">
+              The principles that guide our decisions, our service and the
+              relationships we build across the global logistics industry.
+            </p>
+
+            <div className="mx-auto mt-6 h-1 w-16 bg-[#C8102E]" />
+          </div>
+
+          <div className="mt-12 grid gap-7 lg:grid-cols-2">
+            {/* VISION */}
+            <article className="group relative overflow-hidden border border-gray-200 bg-white p-7 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-[#D6B342] hover:shadow-xl sm:p-10">
+              <div className="absolute -right-5 -top-8 text-[130px] font-black leading-none text-[#0B223D]/[0.035]">
+                01
+              </div>
+
+              <div className="relative z-10 flex h-16 w-16 items-center justify-center bg-[#0B223D] text-white transition duration-300 group-hover:bg-[#C8102E]">
+                <Eye size={30} strokeWidth={1.7} />
+              </div>
+
+              <p className="relative z-10 mt-8 text-xs font-extrabold uppercase tracking-[0.22em] text-[#C8102E]">
+                Our Vision
+              </p>
+
+              <h3 className="relative z-10 mt-3 max-w-md text-2xl font-extrabold leading-snug text-[#0B223D] sm:text-3xl">
+                Connecting Businesses Across Continents
+              </h3>
+
+              <p className="relative z-10 mt-5 text-sm leading-8 text-gray-600 sm:text-base">
+                To be recognised among the most trusted and dependable names in
+                international logistics — connecting businesses across
+                continents through reliable freight solutions, transparent
+                service and lasting partnerships.
+              </p>
+
+              <div className="relative z-10 mt-8 flex items-center gap-3 border-t border-gray-100 pt-6">
+                <Globe2 size={20} className="text-[#C8102E]" />
+                <span className="text-xs font-bold uppercase tracking-wider text-[#0B223D]">
+                  Building Global Connections
+                </span>
+              </div>
+
+              <div className="absolute bottom-0 left-0 h-1 w-0 bg-[#C8102E] transition-all duration-500 group-hover:w-full" />
+            </article>
+
+            {/* MISSION */}
+            <article className="group relative overflow-hidden border border-gray-200 bg-white p-7 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-[#D6B342] hover:shadow-xl sm:p-10">
+              <div className="absolute -right-5 -top-8 text-[130px] font-black leading-none text-[#0B223D]/[0.035]">
+                02
+              </div>
+
+              <div className="relative z-10 flex h-16 w-16 items-center justify-center bg-[#C8102E] text-white transition duration-300 group-hover:bg-[#0B223D]">
+                <Target size={30} strokeWidth={1.7} />
+              </div>
+
+              <p className="relative z-10 mt-8 text-xs font-extrabold uppercase tracking-[0.22em] text-[#C8102E]">
+                Our Mission
+              </p>
+
+              <h3 className="relative z-10 mt-3 max-w-md text-2xl font-extrabold leading-snug text-[#0B223D] sm:text-3xl">
+                Delivering Logistics with Confidence
+              </h3>
+
+              <p className="relative z-10 mt-5 text-sm leading-8 text-gray-600 sm:text-base">
+                To deliver seamless, efficient and cost-effective freight
+                forwarding solutions by sea and air — supported by accurate
+                documentation, proactive communication and a global partner
+                network — so that our customers can trade across borders with
+                complete confidence.
+              </p>
+
+              <div className="relative z-10 mt-8 flex items-center gap-3 border-t border-gray-100 pt-6">
+                <Ship size={20} className="text-[#C8102E]" />
+                <span className="text-xs font-bold uppercase tracking-wider text-[#0B223D]">
+                  Delivering Dependable Solutions
+                </span>
+              </div>
+
+              <div className="absolute bottom-0 left-0 h-1 w-0 bg-[#C8102E] transition-all duration-500 group-hover:w-full" />
+            </article>
           </div>
         </div>
       </section>
@@ -523,7 +621,6 @@ export default function OurStory() {
               commitment to building dependable logistics partnerships.
             </p>
           </div>
-
           {/* MANAGING DIRECTOR */}
           <div className="grid overflow-hidden bg-[#0B223D] shadow-xl lg:grid-cols-[0.85fr_1.15fr]">
             {/* IMAGE */}
@@ -587,42 +684,50 @@ export default function OurStory() {
               </div>
             </div>
           </div>
-
+       
           {/* CEO PROFILE */}
-          <div className="mt-8 grid overflow-hidden border border-gray-200 bg-white shadow-sm md:grid-cols-[260px_1fr]">
+          <div className="mt-8 grid overflow-hidden bg-[#0B223D] shadow-xl md:grid-cols-[260px_1fr]">
             {/* CEO INTRODUCTION */}
-            <div className="relative flex flex-col justify-center bg-[#181818] p-7 text-white sm:p-9">
+            <div className="relative flex flex-col justify-center overflow-hidden border-b border-white/10 p-7 text-white sm:p-9 md:border-b-0 md:border-r md:border-white/10">
               <div className="absolute right-0 top-0 h-full w-1 bg-[#C8102E]" />
 
-              <div className="flex h-20 w-20 items-center justify-center rounded-full border border-white/20 bg-white/10 text-2xl font-extrabold text-white">
+              <div className="absolute -right-5 -top-5 text-[130px] font-black leading-none text-white/[0.035]">
+                02
+              </div>
+
+              <div className="relative z-10 flex h-20 w-20 items-center justify-center rounded-full border border-white/20 bg-white/10 text-2xl font-extrabold text-white">
                 MN
               </div>
 
-              <p className="mt-6 text-[10px] font-bold uppercase tracking-[0.2em] text-red-400">
+              <p className="relative z-10 mt-6 text-[10px] font-bold uppercase tracking-[0.2em] text-[#D6B342]">
                 Executive Leadership
               </p>
 
-              <h3 className="mt-3 text-2xl font-extrabold">Ms. Nandini</h3>
+              <h3 className="relative z-10 mt-3 text-2xl font-extrabold">
+                Ms. Nandini
+              </h3>
 
-              <p className="mt-2 text-sm text-gray-300">
+              <p className="relative z-10 mt-2 text-sm text-gray-300">
                 Chief Executive Officer (CEO)
               </p>
+
+              <div className="relative z-10 mt-6 h-1 w-12 bg-[#C8102E]" />
             </div>
 
             {/* CEO DETAILS */}
-            <div className="p-7 sm:p-9">
-              <p className="text-sm font-semibold leading-7 text-gray-900">
+            <div className="p-7 text-white sm:p-9 lg:p-10">
+              <p className="text-sm font-semibold leading-7 text-gray-100">
                 {leaders[1].description}
               </p>
 
-              <div className="mt-4 space-y-3 text-sm leading-7 text-gray-600">
+              <div className="mt-5 space-y-3 text-sm leading-7 text-gray-300">
                 {leaders[1].paragraphs.map((paragraph) => (
                   <p key={paragraph}>{paragraph}</p>
                 ))}
               </div>
 
-              <div className="mt-7 border-t border-gray-200 pt-6">
-                <h4 className="text-xs font-extrabold uppercase tracking-[0.18em] text-[#0B223D]">
+              <div className="mt-8 border-t border-white/15 pt-6">
+                <h4 className="text-xs font-extrabold uppercase tracking-[0.18em] text-[#D6B342]">
                   Areas of Expertise
                 </h4>
 
@@ -631,9 +736,9 @@ export default function OurStory() {
                     <div key={item} className="flex items-start gap-2">
                       <CheckCircle2
                         size={16}
-                        className="mt-1 shrink-0 text-[#C8102E]"
+                        className="mt-1 shrink-0 text-[#D6B342]"
                       />
-                      <span className="text-xs leading-5 text-gray-600">
+                      <span className="text-xs leading-5 text-gray-200">
                         {item}
                       </span>
                     </div>
@@ -642,6 +747,7 @@ export default function OurStory() {
               </div>
             </div>
           </div>
+        
         </div>
       </section>
 
@@ -691,3 +797,5 @@ export default function OurStory() {
     </main>
   );
 }
+
+

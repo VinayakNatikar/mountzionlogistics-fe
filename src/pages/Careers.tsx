@@ -183,7 +183,7 @@ export default function Careers() {
   const applicationEmail = "info@mountzionlogistics.com";
 
   return (
-    <main>
+    <main className="bg-white">
       <PageHero
         title="Build Your Career in Global Logistics"
         subtitle="Join a team that takes ownership, communicates clearly and cares about getting every shipment right."
@@ -193,8 +193,10 @@ export default function Careers() {
       />
 
       {/* INTRODUCTION */}
-      <section className="bg-white px-5 py-16 sm:px-8 lg:py-20">
-        <div className="mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-2 lg:gap-14">
+      <section className="relative overflow-hidden bg-white px-5 py-16 sm:px-8 lg:py-20">
+        <div className="pointer-events-none absolute -right-20 top-10 h-64 w-64 rounded-full bg-[#FCECEF]/60 blur-3xl" />
+
+        <div className="relative mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-2 lg:gap-14">
           <div>
             <SectionHeading
               eyebrow="Careers at Mount Zion"
@@ -228,7 +230,7 @@ export default function Careers() {
 
             <a
               href="#open-positions"
-              className="mt-7 inline-flex items-center gap-3 bg-[#C8102E] px-6 py-3.5 text-sm font-bold text-white transition hover:bg-[#A50D25]"
+              className="mt-7 inline-flex items-center gap-3 bg-[#C8102E] px-6 py-3.5 text-sm font-bold text-white shadow-sm transition hover:-translate-y-0.5 hover:bg-[#A50D25] hover:shadow-md"
             >
               View Open Positions
               <ArrowRight size={17} />
@@ -236,18 +238,20 @@ export default function Careers() {
           </div>
 
           <div className="relative pb-5 pl-3 sm:pl-5">
+            <div className="absolute -right-2 -top-3 h-28 w-28 border-r-4 border-t-4 border-[#D6B342]" />
+
             <img
               src="/images/logistics-careers.jpg"
               alt="Logistics professionals working together"
-              className="h-[340px] w-full object-cover sm:h-[430px]"
+              className="relative h-[340px] w-full border border-gray-100 object-cover shadow-lg sm:h-[430px]"
             />
 
-            <div className="absolute -bottom-1 left-0 max-w-[260px] bg-[#C8102E] p-5 text-white shadow-lg sm:-left-2 sm:p-6">
-              <BriefcaseBusiness size={26} />
+            <div className="absolute -bottom-1 left-0 max-w-[280px] border-l-4 border-[#D6B342] bg-[#0B223D] p-5 text-white shadow-xl sm:-left-2 sm:p-6">
+              <BriefcaseBusiness size={26} className="text-[#D6B342]" />
               <p className="mt-3 text-lg font-extrabold">
                 Build Skills That Travel
               </p>
-              <p className="mt-2 text-sm leading-6 text-white/80">
+              <p className="mt-2 text-sm leading-6 text-white/75">
                 Learn international logistics through real work and
                 responsibility.
               </p>
@@ -257,7 +261,7 @@ export default function Careers() {
       </section>
 
       {/* WHY WORK WITH US */}
-      <section className="bg-[#F7F7F7] px-5 py-16 sm:px-8 lg:py-20">
+      <section className="bg-[#F5F7FA] px-5 py-16 sm:px-8 lg:py-20">
         <div className="mx-auto max-w-7xl">
           <SectionHeading
             eyebrow="Why Join Us"
@@ -273,19 +277,23 @@ export default function Careers() {
               return (
                 <div
                   key={item.title}
-                  className="group border border-gray-100 bg-white p-6 transition duration-300 hover:-translate-y-1 hover:border-[#C8102E]/30 hover:shadow-lg"
+                  className="group relative overflow-hidden border border-gray-100 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-[#C8102E]/30 hover:shadow-xl"
                 >
+                  <div className="absolute right-0 top-0 h-16 w-16 border-r-2 border-t-2 border-[#D6B342]/40 transition group-hover:border-[#C8102E]/50" />
+
                   <div className="flex h-12 w-12 items-center justify-center bg-[#FCECEF] text-[#C8102E] transition group-hover:bg-[#C8102E] group-hover:text-white">
                     <Icon size={23} />
                   </div>
 
-                  <h3 className="mt-5 text-base font-bold text-[#222222]">
+                  <h3 className="mt-5 text-base font-bold text-[#0B223D]">
                     {item.title}
                   </h3>
 
                   <p className="mt-3 text-sm leading-7 text-gray-600">
                     {item.description}
                   </p>
+
+                  <div className="mt-5 h-0.5 w-10 bg-[#D6B342] transition-all duration-300 group-hover:w-16" />
                 </div>
               );
             })}
@@ -322,46 +330,65 @@ export default function Careers() {
                 contribution can make a difference.
               </p>
             </div>
+
+            <div className="mt-7 flex items-center gap-3 border-l-4 border-[#D6B342] bg-[#F5F7FA] px-5 py-4">
+              <Handshake size={25} className="shrink-0 text-[#C8102E]" />
+              <p className="text-sm font-semibold leading-6 text-[#0B223D]">
+                A workplace built on teamwork, trust and shared responsibility.
+              </p>
+            </div>
           </div>
 
           <div className="grid grid-cols-2 gap-3 sm:gap-4">
-            <div className="bg-[#222222] p-5 text-white sm:p-7">
-              <Users size={25} className="text-[#E45A70]" />
-              <h3 className="mt-4 text-base font-bold">Direct Teamwork</h3>
-              <p className="mt-2 text-xs leading-6 text-white/65 sm:text-sm">
+            <div className="border border-gray-100 bg-[#F5F7FA] p-5 shadow-sm transition hover:-translate-y-1 hover:shadow-md sm:p-7">
+              <Users size={25} className="text-[#C8102E]" />
+              <h3 className="mt-4 text-base font-bold text-[#0B223D]">
+                Direct Teamwork
+              </h3>
+              <p className="mt-2 text-xs leading-6 text-gray-600 sm:text-sm">
                 Work closely with experienced colleagues and leadership.
               </p>
+              <div className="mt-5 h-1 w-10 bg-[#D6B342]" />
             </div>
 
-            <div className="mt-7 bg-[#C8102E] p-5 text-white sm:mt-9 sm:p-7">
-              <Target size={25} />
-              <h3 className="mt-4 text-base font-bold">Ownership</h3>
-              <p className="mt-2 text-xs leading-6 text-white/80 sm:text-sm">
+            <div className="mt-7 border border-[#F2D8DE] bg-[#FCECEF] p-5 shadow-sm transition hover:-translate-y-1 hover:shadow-md sm:mt-9 sm:p-7">
+              <Target size={25} className="text-[#C8102E]" />
+              <h3 className="mt-4 text-base font-bold text-[#0B223D]">
+                Ownership
+              </h3>
+              <p className="mt-2 text-xs leading-6 text-gray-600 sm:text-sm">
                 Take responsibility and see the impact of your work.
               </p>
+              <div className="mt-5 h-1 w-10 bg-[#C8102E]" />
             </div>
 
-            <div className="-mt-7 bg-[#F7F7F7] p-5 text-[#222222] sm:-mt-9 sm:p-7">
+            <div className="-mt-7 border border-gray-100 bg-white p-5 shadow-sm transition hover:-translate-y-1 hover:shadow-md sm:-mt-9 sm:p-7">
               <Globe2 size={25} className="text-[#C8102E]" />
-              <h3 className="mt-4 text-base font-bold">Global Exposure</h3>
+              <h3 className="mt-4 text-base font-bold text-[#0B223D]">
+                Global Exposure
+              </h3>
               <p className="mt-2 text-xs leading-6 text-gray-600 sm:text-sm">
                 Understand international trade and global logistics.
               </p>
+              <div className="mt-5 h-1 w-10 bg-[#D6B342]" />
             </div>
 
-            <div className="bg-[#FCECEF] p-5 text-[#222222] sm:p-7">
+            <div className="border border-gray-100 bg-[#F5F7FA] p-5 shadow-sm transition hover:-translate-y-1 hover:shadow-md sm:p-7">
               <TrendingUp size={25} className="text-[#C8102E]" />
-              <h3 className="mt-4 text-base font-bold">Career Growth</h3>
+              <h3 className="mt-4 text-base font-bold text-[#0B223D]">
+                Career Growth
+              </h3>
               <p className="mt-2 text-xs leading-6 text-gray-600 sm:text-sm">
                 Develop practical skills and grow through performance.
               </p>
+              <div className="mt-5 h-1 w-10 bg-[#D6B342]" />
             </div>
           </div>
         </div>
       </section>
 
       {/* WHAT WE OFFER */}
-      <section className="bg-[#F7F7F7] px-5 py-16 sm:px-8 lg:py-20">
+      <section className="bg-[#F5F7FA] px-5 py-16 sm:px-8 lg:py-20">
         <div className="mx-auto max-w-7xl">
           <SectionHeading
             eyebrow="Employee Opportunities"
@@ -370,14 +397,18 @@ export default function Careers() {
             align="center"
           />
 
-          <div className="mx-auto mt-10 grid max-w-4xl gap-x-10 gap-y-5 sm:grid-cols-2">
+          <div className="mx-auto mt-10 grid max-w-5xl gap-4 sm:grid-cols-2">
             {benefitsOffered.map((benefit) => (
-              <div key={benefit} className="flex items-start gap-3">
-                <CheckCircle2
-                  size={19}
-                  className="mt-1 shrink-0 text-[#C8102E]"
-                />
-                <p className="text-sm leading-7 text-gray-600">{benefit}</p>
+              <div
+                key={benefit}
+                className="flex items-start gap-4 border border-gray-100 bg-white p-5 shadow-sm transition hover:border-[#C8102E]/30 hover:shadow-md"
+              >
+                <div className="flex h-9 w-9 shrink-0 items-center justify-center bg-[#FCECEF] text-[#C8102E]">
+                  <CheckCircle2 size={19} />
+                </div>
+                <p className="pt-1 text-sm leading-7 text-gray-600">
+                  {benefit}
+                </p>
               </div>
             ))}
           </div>
@@ -411,22 +442,22 @@ export default function Careers() {
               return (
                 <article
                   key={position.title}
-                  className="border border-gray-200 bg-white p-5 transition hover:border-[#C8102E]/50 hover:shadow-md sm:p-7"
+                  className="group border border-gray-200 bg-white p-5 shadow-sm transition duration-300 hover:border-[#C8102E]/40 hover:shadow-lg sm:p-7"
                 >
                   <div className="flex flex-col justify-between gap-5 md:flex-row md:items-start">
                     <div className="max-w-3xl">
                       <div className="flex flex-wrap items-center gap-3">
-                        <span className="bg-[#FCECEF] px-3 py-1 text-[10px] font-bold tracking-wider text-[#C8102E]">
+                        <span className="border border-[#F2D8DE] bg-[#FCECEF] px-3 py-1 text-[10px] font-bold tracking-wider text-[#C8102E]">
                           POSITION {String(index + 1).padStart(2, "0")}
                         </span>
 
                         <span className="flex items-center gap-2 text-xs font-semibold text-gray-500">
-                          <Clock3 size={14} />
+                          <Clock3 size={14} className="text-[#C8102E]" />
                           {position.experience}
                         </span>
                       </div>
 
-                      <h3 className="mt-4 text-lg font-extrabold text-[#222222] sm:text-xl">
+                      <h3 className="mt-4 text-lg font-extrabold text-[#0B223D] sm:text-xl">
                         {position.title}
                       </h3>
 
@@ -445,7 +476,7 @@ export default function Careers() {
                   </div>
 
                   <div className="mt-6 border-t border-gray-100 pt-5">
-                    <h4 className="text-sm font-bold text-[#222222]">
+                    <h4 className="text-sm font-bold text-[#0B223D]">
                       What We Are Looking For
                     </h4>
 
@@ -479,7 +510,7 @@ export default function Careers() {
       </section>
 
       {/* HIRING PROCESS */}
-      <section className="bg-[#F7F7F7] px-5 py-16 sm:px-8 lg:py-20">
+      <section className="bg-[#F5F7FA] px-5 py-16 sm:px-8 lg:py-20">
         <div className="mx-auto max-w-7xl">
           <SectionHeading
             eyebrow="How We Hire"
@@ -488,17 +519,16 @@ export default function Careers() {
             align="center"
           />
 
-          <div className="mt-11 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-            {hiringSteps.map((step, index) => {
+          <div className="mt-11 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {hiringSteps.map((step) => {
               const Icon = step.icon;
 
               return (
-                <div key={step.number} className="relative">
-                  {index !== hiringSteps.length - 1 && (
-                    <div className="absolute left-16 top-7 hidden h-px w-[calc(100%-35px)] bg-gray-300 lg:block" />
-                  )}
-
-                  <div className="relative z-10 flex h-12 w-12 items-center justify-center bg-[#C8102E] text-white">
+                <div
+                  key={step.number}
+                  className="relative border border-gray-100 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
+                >
+                  <div className="flex h-12 w-12 items-center justify-center bg-[#FCECEF] text-[#C8102E]">
                     <Icon size={22} />
                   </div>
 
@@ -506,13 +536,15 @@ export default function Careers() {
                     STEP {step.number}
                   </p>
 
-                  <h3 className="mt-2 text-base font-bold text-[#222222]">
+                  <h3 className="mt-2 text-base font-bold text-[#0B223D]">
                     {step.title}
                   </h3>
 
                   <p className="mt-3 text-sm leading-7 text-gray-600">
                     {step.description}
                   </p>
+
+                  <div className="mt-5 h-1 w-10 bg-[#D6B342]" />
                 </div>
               );
             })}
@@ -522,37 +554,44 @@ export default function Careers() {
 
       {/* APPLICATION CTA */}
       <section className="bg-white px-5 py-16 sm:px-8 lg:py-20">
-        <div className="mx-auto max-w-5xl bg-[#222222] px-6 py-12 text-center sm:px-12 sm:py-14">
-          <GraduationCap size={38} className="mx-auto text-[#E45A70]" />
+        <div className="relative mx-auto max-w-5xl overflow-hidden border border-gray-200 bg-[#F5F7FA] px-6 py-12 text-center shadow-sm sm:px-12 sm:py-14">
+          <div className="absolute -right-12 -top-12 h-48 w-48 rounded-full border-[24px] border-[#D6B342]/10" />
+          <div className="absolute -bottom-16 -left-12 h-48 w-48 rounded-full border-[24px] border-[#C8102E]/5" />
 
-          <p className="mt-5 text-[11px] font-bold uppercase tracking-[0.2em] text-[#E45A70]">
-            Your Next Opportunity
-          </p>
+          <div className="relative">
+            <div className="mx-auto flex h-16 w-16 items-center justify-center border border-[#F2D8DE] bg-white text-[#C8102E] shadow-sm">
+              <GraduationCap size={34} />
+            </div>
 
-          <h2 className="mt-3 text-2xl font-extrabold text-white sm:text-4xl">
-            Don’t See the Right Role?
-          </h2>
+            <p className="mt-5 text-[11px] font-bold uppercase tracking-[0.2em] text-[#C8102E]">
+              Your Next Opportunity
+            </p>
 
-          <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-white/65 sm:text-base">
-            We are always interested in hearing from people who are passionate
-            about logistics and international trade. Send us your CV and tell us
-            how you could contribute to our team.
-          </p>
+            <h2 className="mt-3 text-2xl font-extrabold text-[#0B223D] sm:text-4xl">
+              Don’t See the Right Role?
+            </h2>
 
-          <a
-            href={`mailto:${applicationEmail}?subject=${encodeURIComponent(
-              "Career Application – Mount Zion Logistics",
-            )}`}
-            className="mt-7 inline-flex items-center justify-center gap-3 bg-[#C8102E] px-7 py-3.5 text-sm font-bold text-white transition hover:bg-[#A50D25]"
-          >
-            <Send size={16} />
-            Send Your CV
-          </a>
+            <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-gray-600 sm:text-base">
+              We are always interested in hearing from people who are passionate
+              about logistics and international trade. Send us your CV and tell
+              us how you could contribute to our team.
+            </p>
 
-          <p className="mt-5 flex items-center justify-center gap-2 text-xs text-white/60">
-            <Mail size={14} />
-            {applicationEmail}
-          </p>
+            <a
+              href={`mailto:${applicationEmail}?subject=${encodeURIComponent(
+                "Career Application – Mount Zion Logistics",
+              )}`}
+              className="mt-7 inline-flex items-center justify-center gap-3 bg-[#C8102E] px-7 py-3.5 text-sm font-bold text-white shadow-sm transition hover:-translate-y-0.5 hover:bg-[#A50D25] hover:shadow-md"
+            >
+              <Send size={16} />
+              Send Your CV
+            </a>
+
+            <p className="mt-5 flex items-center justify-center gap-2 text-xs text-gray-500">
+              <Mail size={14} className="text-[#C8102E]" />
+              {applicationEmail}
+            </p>
+          </div>
         </div>
       </section>
 

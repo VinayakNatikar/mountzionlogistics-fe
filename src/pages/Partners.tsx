@@ -72,8 +72,6 @@ const partnerCategories = [
   },
 ];
 
-
-
 const tradeLanes = [
   {
     title: "India ↔ Middle East",
@@ -120,6 +118,25 @@ const partnerTypes = [
   "Other",
 ];
 
+const carrierSelection = [
+  {
+    title: "Schedule Reliability",
+    text: "Choosing services that align with cargo readiness and delivery requirements.",
+  },
+  {
+    title: "Equipment Availability",
+    text: "Considering the equipment and space needed for the shipment.",
+  },
+  {
+    title: "Competitive Rates",
+    text: "Evaluating the overall freight cost and service value.",
+  },
+  {
+    title: "Operational Coordination",
+    text: "Working with relevant service partners to manage shipment milestones.",
+  },
+];
+
 function PartnerCard({
   title,
   description,
@@ -130,14 +147,22 @@ function PartnerCard({
   icon: React.ElementType;
 }) {
   return (
-    <div className="group border border-gray-200 bg-white p-6 transition duration-300 hover:-translate-y-1 hover:border-[#C8102E] hover:shadow-lg sm:p-7">
-      <div className="flex h-12 w-12 items-center justify-center bg-red-50 text-[#C8102E] transition group-hover:bg-[#C8102E] group-hover:text-white">
-        <Icon size={24} />
+    <div className="group relative overflow-hidden border border-gray-200 bg-white p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#C8102E]/50 hover:shadow-xl sm:p-7">
+      <div className="absolute right-0 top-0 h-20 w-20 translate-x-8 -translate-y-8 rounded-full border-[12px] border-[#D6B342]/10 transition-transform duration-500 group-hover:scale-125" />
+
+      <div className="relative flex h-12 w-12 items-center justify-center bg-red-50 text-[#C8102E] transition-all duration-300 group-hover:bg-[#C8102E] group-hover:text-white">
+        <Icon size={23} strokeWidth={1.8} />
       </div>
 
-      <h3 className="mt-5 text-lg font-bold text-gray-900">{title}</h3>
+      <h3 className="relative mt-5 text-lg font-bold leading-snug text-[#0B223D]">
+        {title}
+      </h3>
 
-      <p className="mt-3 text-sm leading-7 text-gray-600">{description}</p>
+      <p className="relative mt-3 text-sm leading-7 text-gray-600">
+        {description}
+      </p>
+
+      <div className="mt-6 h-[2px] w-10 bg-[#D6B342] transition-all duration-300 group-hover:w-16" />
     </div>
   );
 }
@@ -153,15 +178,17 @@ export default function Partners() {
       />
 
       {/* INTRODUCTION */}
-      <section className="px-5 py-16 sm:px-8 lg:py-20">
-        <div className="mx-auto max-w-5xl text-center">
+      <section className="relative overflow-hidden bg-white px-5 py-16 sm:px-8 lg:py-20">
+        <div className="pointer-events-none absolute -left-20 top-10 h-64 w-64 rounded-full border border-[#0B223D]/[0.05]" />
+
+        <div className="relative mx-auto max-w-5xl text-center">
           <SectionHeading
             eyebrow="The Strength Behind Every Shipment"
             title="The Network Behind Every Shipment"
             align="center"
           />
 
-          <div className="mt-6 space-y-4 text-sm leading-7 text-gray-600 sm:text-base sm:leading-8">
+          <div className="mx-auto mt-6 max-w-4xl space-y-4 text-sm leading-8 text-gray-600 sm:text-base">
             <p>
               When you hand us a consignment, you draw on relationships built
               through years of logistics experience and shipment coordination
@@ -179,12 +206,16 @@ export default function Partners() {
               commercial practices and accountability.
             </p>
           </div>
+
+          <div className="mx-auto mt-9 h-1 w-20 bg-[#C8102E]" />
         </div>
       </section>
 
       {/* NETWORK STATS */}
-      <section className="bg-[#181818] px-5 py-10 sm:px-8">
-        <div className="mx-auto grid max-w-6xl grid-cols-1 gap-8 text-center sm:grid-cols-3">
+      <section className="relative overflow-hidden border-y border-gray-200 bg-[#F5F7FA] px-5 py-12 sm:px-8 lg:py-14">
+        <div className="pointer-events-none absolute -right-20 -top-24 h-72 w-72 rounded-full border border-[#D6B342]/20" />
+
+        <div className="relative mx-auto grid max-w-6xl grid-cols-1 gap-8 sm:grid-cols-3 sm:gap-5">
           {[
             {
               icon: Globe2,
@@ -201,31 +232,40 @@ export default function Partners() {
               value: "100+",
               label: "Customers Served",
             },
-          ].map((item) => {
+          ].map((item, index) => {
             const Icon = item.icon;
 
             return (
-              <div key={item.label}>
-                <Icon className="mx-auto text-red-400" size={27} />
+              <div
+                key={item.label}
+                className={`flex flex-col items-center px-5 text-center ${
+                  index !== 2 ? "sm:border-r sm:border-gray-200" : ""
+                }`}
+              >
+                <div className="flex h-12 w-12 items-center justify-center bg-white text-[#C8102E] shadow-sm">
+                  <Icon size={24} strokeWidth={1.8} />
+                </div>
 
-                <p className="mt-3 text-3xl font-extrabold text-white">
+                <p className="mt-4 text-3xl font-extrabold tracking-tight text-[#0B223D]">
                   {item.value}
                 </p>
 
-                <p className="mt-2 text-sm text-gray-400">{item.label}</p>
+                <p className="mt-2 text-sm font-medium text-gray-500">
+                  {item.label}
+                </p>
               </div>
             );
           })}
         </div>
 
-        <p className="mx-auto mt-7 max-w-4xl text-center text-xs leading-6 text-gray-500">
+        <p className="relative mx-auto mt-8 max-w-4xl text-center text-xs leading-6 text-gray-500">
           Figures are based on the company content document and should be
           verified against current company records before publication.
         </p>
       </section>
 
       {/* PARTNER CATEGORIES */}
-      <section className="bg-gray-50 px-5 py-16 sm:px-8 lg:py-20">
+      <section className="bg-white px-5 py-16 sm:px-8 lg:py-20">
         <div className="mx-auto max-w-7xl">
           <SectionHeading
             eyebrow="Our Global Network"
@@ -248,29 +288,32 @@ export default function Partners() {
       </section>
 
       {/* CARRIER APPROACH */}
-      <section className="px-5 py-16 sm:px-8 lg:py-20">
-        <div className="mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-2 lg:gap-14">
+      <section className="relative overflow-hidden bg-[#F5F7FA] px-5 py-16 sm:px-8 lg:py-20">
+        <div className="pointer-events-none absolute -right-24 top-0 h-72 w-72 rounded-full border border-[#0B223D]/[0.05]" />
+
+        <div className="relative mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-2 lg:gap-14">
+          {/* LEFT CONTENT */}
           <div>
-            <div className="flex h-12 w-12 items-center justify-center bg-red-50 text-[#C8102E]">
-              <Anchor size={26} />
+            <div className="flex h-12 w-12 items-center justify-center bg-white text-[#C8102E] shadow-sm">
+              <Anchor size={25} />
             </div>
 
             <p className="mt-5 text-xs font-bold uppercase tracking-[0.2em] text-[#C8102E]">
               Carrier Relationships
             </p>
 
-            <h2 className="mt-3 text-3xl font-extrabold text-gray-900 sm:text-4xl">
+            <h2 className="mt-3 text-3xl font-extrabold leading-tight tracking-tight text-[#0B223D] sm:text-4xl">
               Carriers We Work With
             </h2>
 
-            <p className="mt-5 text-sm leading-7 text-gray-600 sm:text-base sm:leading-8">
+            <p className="mt-5 text-sm leading-8 text-gray-600 sm:text-base">
               We book across major global shipping lines and international
               airlines, selecting the carrier for each shipment on the basis of
               schedule reliability, equipment availability and rate — not on who
               pays us the most commission.
             </p>
 
-            <p className="mt-4 text-sm leading-7 text-gray-600 sm:text-base sm:leading-8">
+            <p className="mt-4 text-sm leading-8 text-gray-600 sm:text-base">
               Our focus is on finding a suitable service for each cargo
               requirement and coordinating the movement with the relevant
               carrier and service partners.
@@ -278,56 +321,47 @@ export default function Partners() {
 
             <Link
               to="/contact"
-              className="mt-7 inline-flex items-center gap-3 bg-[#C8102E] px-6 py-3.5 text-sm font-bold text-white transition hover:bg-red-700"
+              className="mt-7 inline-flex items-center gap-3 bg-[#C8102E] px-6 py-3.5 text-sm font-bold text-white shadow-sm transition hover:bg-[#A90D26] hover:shadow-md"
             >
               Discuss Your Shipment
               <ArrowRight size={17} />
             </Link>
           </div>
 
-          <div className="relative overflow-hidden bg-[#181818] p-7 sm:p-9">
-            <div className="absolute -right-16 -top-16 h-56 w-56 rounded-full border-[30px] border-white/5" />
+          {/* RIGHT CARD */}
+          <div className="relative">
+            <div className="absolute -bottom-3 -right-3 h-full w-full border border-[#D6B342]/60" />
 
-            <div className="relative">
-              <p className="text-xs font-bold uppercase tracking-[0.2em] text-red-400">
-                How We Select
-              </p>
+            <div className="relative border border-gray-200 bg-white p-7 shadow-lg sm:p-9">
+              <div className="flex items-center gap-4 border-b border-gray-100 pb-6">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center bg-red-50 text-[#C8102E]">
+                  <Ship size={25} />
+                </div>
 
-              <h3 className="mt-3 text-2xl font-extrabold text-white">
-                The Right Carrier for Every Cargo
-              </h3>
+                <div>
+                  <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#C8102E]">
+                    How We Select
+                  </p>
 
-              <div className="mt-7 space-y-5">
-                {[
-                  {
-                    title: "Schedule Reliability",
-                    text: "Choosing services that align with cargo readiness and delivery requirements.",
-                  },
-                  {
-                    title: "Equipment Availability",
-                    text: "Considering the equipment and space needed for the shipment.",
-                  },
-                  {
-                    title: "Competitive Rates",
-                    text: "Evaluating the overall freight cost and service value.",
-                  },
-                  {
-                    title: "Operational Coordination",
-                    text: "Working with relevant service partners to manage shipment milestones.",
-                  },
-                ].map((item) => (
-                  <div key={item.title} className="flex gap-3">
-                    <CheckCircle2
-                      size={20}
-                      className="mt-1 shrink-0 text-red-400"
-                    />
+                  <h3 className="mt-1 text-xl font-extrabold text-[#0B223D] sm:text-2xl">
+                    The Right Carrier for Every Cargo
+                  </h3>
+                </div>
+              </div>
+
+              <div className="mt-7 space-y-6">
+                {carrierSelection.map((item, index) => (
+                  <div key={item.title} className="flex items-start gap-4">
+                    <div className="flex h-9 w-9 shrink-0 items-center justify-center bg-[#F5F7FA] text-sm font-extrabold text-[#C8102E]">
+                      0{index + 1}
+                    </div>
 
                     <div>
-                      <h4 className="text-sm font-bold text-white">
+                      <h4 className="text-sm font-bold text-[#0B223D]">
                         {item.title}
                       </h4>
 
-                      <p className="mt-1 text-sm leading-6 text-gray-400">
+                      <p className="mt-1.5 text-sm leading-6 text-gray-600">
                         {item.text}
                       </p>
                     </div>
@@ -340,7 +374,7 @@ export default function Partners() {
       </section>
 
       {/* CUSTOMER TRUST */}
-      <section className="bg-gray-50 px-5 py-16 sm:px-8 lg:py-20">
+      <section className="bg-white px-5 py-16 sm:px-8 lg:py-20">
         <div className="mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-2 lg:gap-14">
           <div>
             <SectionHeading
@@ -348,7 +382,7 @@ export default function Partners() {
               title="Trusted By Businesses Across India and Beyond"
             />
 
-            <div className="mt-6 space-y-4 text-sm leading-7 text-gray-600 sm:text-base sm:leading-8">
+            <div className="mt-6 space-y-4 text-sm leading-8 text-gray-600 sm:text-base">
               <p>
                 Our leadership has handled logistics requirements for customers
                 across India and international markets — including
@@ -368,7 +402,7 @@ export default function Partners() {
 
             <Link
               to="/contact"
-              className="mt-7 inline-flex items-center gap-3 font-bold text-[#C8102E] transition hover:gap-5"
+              className="mt-7 inline-flex items-center gap-3 font-bold text-[#C8102E] transition-all hover:gap-5"
             >
               Work With Our Team
               <ArrowRight size={18} />
@@ -376,24 +410,32 @@ export default function Partners() {
           </div>
 
           <div className="grid gap-4 sm:grid-cols-2">
-            <div className="bg-[#181818] p-6 text-white sm:col-span-2 sm:p-8">
-              <Building2 size={28} className="text-red-400" />
+            <div className="relative overflow-hidden border border-gray-200 bg-[#F5F7FA] p-6 sm:col-span-2 sm:p-8">
+              <div className="absolute -right-8 -top-8 h-32 w-32 rounded-full border-[18px] border-[#D6B342]/10" />
 
-              <h3 className="mt-4 text-xl font-bold">
-                Businesses Across Industries
-              </h3>
+              <div className="relative">
+                <div className="flex h-12 w-12 items-center justify-center bg-white text-[#C8102E] shadow-sm">
+                  <Building2 size={25} />
+                </div>
 
-              <p className="mt-2 text-sm leading-7 text-gray-300">
-                Supporting manufacturers, exporters, importers, traders and
-                distributors with international freight and logistics
-                coordination.
-              </p>
+                <h3 className="mt-5 text-xl font-bold text-[#0B223D]">
+                  Businesses Across Industries
+                </h3>
+
+                <p className="mt-2 max-w-lg text-sm leading-7 text-gray-600">
+                  Supporting manufacturers, exporters, importers, traders and
+                  distributors with international freight and logistics
+                  coordination.
+                </p>
+              </div>
             </div>
 
-            <div className="border border-gray-200 bg-white p-6">
-              <Package size={25} className="text-[#C8102E]" />
+            <div className="border border-gray-200 bg-white p-6 transition hover:border-[#C8102E]/40 hover:shadow-md">
+              <div className="flex h-11 w-11 items-center justify-center bg-red-50 text-[#C8102E]">
+                <Package size={24} />
+              </div>
 
-              <h3 className="mt-4 font-bold text-gray-900">
+              <h3 className="mt-4 font-bold text-[#0B223D]">
                 Every Shipment Matters
               </h3>
 
@@ -403,10 +445,12 @@ export default function Partners() {
               </p>
             </div>
 
-            <div className="border border-red-100 bg-red-50 p-6">
-              <Handshake size={25} className="text-[#C8102E]" />
+            <div className="border border-gray-200 bg-white p-6 transition hover:border-[#C8102E]/40 hover:shadow-md">
+              <div className="flex h-11 w-11 items-center justify-center bg-red-50 text-[#C8102E]">
+                <Handshake size={24} />
+              </div>
 
-              <h3 className="mt-4 font-bold text-gray-900">
+              <h3 className="mt-4 font-bold text-[#0B223D]">
                 Built on Relationships
               </h3>
 
@@ -425,8 +469,10 @@ export default function Partners() {
       </section>
 
       {/* GLOBAL COVERAGE */}
-      <section className="px-5 py-16 sm:px-8 lg:py-20">
-        <div className="mx-auto max-w-7xl">
+      <section className="relative overflow-hidden bg-[#F5F7FA] px-5 py-16 sm:px-8 lg:py-20">
+        <div className="pointer-events-none absolute -left-20 bottom-0 h-64 w-64 rounded-full border border-[#D6B342]/20" />
+
+        <div className="relative mx-auto max-w-7xl">
           <SectionHeading
             eyebrow="International Reach"
             title="Where We Reach"
@@ -435,20 +481,28 @@ export default function Partners() {
           />
 
           <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {tradeLanes.map((lane) => (
+            {tradeLanes.map((lane, index) => (
               <div
                 key={lane.title}
-                className="group border border-gray-200 bg-white p-6 transition hover:-translate-y-1 hover:border-[#C8102E] hover:shadow-md"
+                className="group relative overflow-hidden border border-gray-200 bg-white p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#C8102E]/50 hover:shadow-lg"
               >
-                <div className="flex h-11 w-11 items-center justify-center bg-red-50 text-[#C8102E] transition group-hover:bg-[#C8102E] group-hover:text-white">
+                <div className="absolute right-5 top-5 text-3xl font-extrabold text-gray-100 transition-colors group-hover:text-red-50">
+                  0{index + 1}
+                </div>
+
+                <div className="relative flex h-11 w-11 items-center justify-center bg-red-50 text-[#C8102E] transition-all group-hover:bg-[#C8102E] group-hover:text-white">
                   <MapPin size={21} />
                 </div>
 
-                <h3 className="mt-4 font-bold text-gray-900">{lane.title}</h3>
+                <h3 className="relative mt-5 font-bold text-[#0B223D]">
+                  {lane.title}
+                </h3>
 
-                <p className="mt-2 text-sm leading-7 text-gray-600">
+                <p className="relative mt-2 text-sm leading-7 text-gray-600">
                   {lane.description}
                 </p>
+
+                <div className="mt-5 h-[2px] w-9 bg-[#D6B342] transition-all duration-300 group-hover:w-16" />
               </div>
             ))}
           </div>
@@ -462,68 +516,85 @@ export default function Partners() {
       </section>
 
       {/* MEMBERSHIPS */}
-      <section className="bg-[#181818] px-5 py-16 sm:px-8 lg:py-20">
-        <div className="mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-2 lg:gap-14">
+      <section className="relative overflow-hidden bg-white px-5 py-16 sm:px-8 lg:py-20">
+        <div className="pointer-events-none absolute -right-20 top-0 h-64 w-64 rounded-full border border-[#0B223D]/[0.05]" />
+
+        <div className="relative mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-2 lg:gap-14">
           <div>
-            <p className="text-xs font-bold uppercase tracking-[0.2em] text-red-400">
+            <div className="flex h-12 w-12 items-center justify-center bg-red-50 text-[#C8102E]">
+              <ShieldCheck size={25} />
+            </div>
+
+            <p className="mt-5 text-xs font-bold uppercase tracking-[0.2em] text-[#C8102E]">
               Compliance & Credentials
             </p>
 
-            <h2 className="mt-3 text-3xl font-extrabold text-white sm:text-4xl">
+            <h2 className="mt-3 text-3xl font-extrabold leading-tight text-[#0B223D] sm:text-4xl">
               Memberships & Accreditations
             </h2>
 
-            <p className="mt-5 text-sm leading-7 text-gray-300 sm:text-base sm:leading-8">
+            <p className="mt-5 text-sm leading-8 text-gray-600 sm:text-base">
               We recognise the importance of regulatory compliance, professional
               standards and transparent business practices in international
               logistics. Relevant company registrations, licences and
               memberships should be shared with customers where applicable.
             </p>
 
-            <p className="mt-4 text-sm leading-7 text-gray-300 sm:text-base sm:leading-8">
+            <p className="mt-4 text-sm leading-8 text-gray-600 sm:text-base">
               For specific registration details or credentials, please contact
               our team.
             </p>
 
             <Link
               to="/contact"
-              className="mt-7 inline-flex items-center gap-3 bg-[#C8102E] px-6 py-3.5 text-sm font-bold text-white transition hover:bg-red-700"
+              className="mt-7 inline-flex items-center gap-3 bg-[#C8102E] px-6 py-3.5 text-sm font-bold text-white shadow-sm transition hover:bg-[#A90D26] hover:shadow-md"
             >
               Contact Our Team
               <ArrowRight size={17} />
             </Link>
           </div>
 
-          <div className="border border-white/10 bg-white/[0.04] p-7 sm:p-8">
-            <div className="flex items-center gap-3">
-              <ShieldCheck size={27} className="text-red-400" />
+          <div className="relative">
+            <div className="absolute -bottom-3 -right-3 h-full w-full border border-[#D6B342]/60" />
 
-              <h3 className="text-xl font-bold text-white">
-                Credentials & Registrations
-              </h3>
-            </div>
+            <div className="relative border border-gray-200 bg-[#F5F7FA] p-7 sm:p-9">
+              <div className="flex items-center gap-4 border-b border-gray-200 pb-6">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center bg-white text-[#C8102E] shadow-sm">
+                  <FileCheck size={25} />
+                </div>
 
-            <p className="mt-4 text-sm leading-7 text-gray-300">
-              Company registration, GST registration, Import Export Code (IEC),
-              applicable transport and customs-related licences, professional
-              memberships and quality certifications can be listed here once
-              their details have been verified.
-            </p>
+                <h3 className="text-xl font-bold text-[#0B223D]">
+                  Credentials & Registrations
+                </h3>
+              </div>
 
-            <div className="mt-6 border-t border-white/10 pt-5">
-              <p className="text-xs leading-6 text-gray-400">
-                Only credentials genuinely held by the company should be
-                displayed. Do not publish unverified certification logos,
-                membership numbers or licence claims.
+              <p className="mt-5 text-sm leading-8 text-gray-600">
+                Company registration, GST registration, Import Export Code
+                (IEC), applicable transport and customs-related licences,
+                professional memberships and quality certifications can be
+                listed here once their details have been verified.
               </p>
+
+              <div className="mt-6 flex items-start gap-3 border-l-[3px] border-[#C8102E] bg-white p-4">
+                <ShieldCheck
+                  size={20}
+                  className="mt-1 shrink-0 text-[#C8102E]"
+                />
+
+                <p className="text-xs leading-6 text-gray-600">
+                  Only credentials genuinely held by the company should be
+                  displayed. Do not publish unverified certification logos,
+                  membership numbers or licence claims.
+                </p>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
       {/* PARTNER REQUIREMENTS */}
-      <section className="bg-gray-50 px-5 py-16 sm:px-8 lg:py-20">
-        <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-2 lg:gap-14">
+      <section className="bg-[#F5F7FA] px-5 py-16 sm:px-8 lg:py-20">
+        <div className="mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-2 lg:gap-14">
           <div>
             <SectionHeading
               eyebrow="Work With Us"
@@ -531,24 +602,38 @@ export default function Partners() {
               description="We are always open to building new relationships with overseas freight forwarding agents, customs brokers, transporters, warehousing operators and carriers — particularly on trade lanes where we are growing."
             />
 
-            <p className="mt-5 text-sm leading-7 text-gray-600 sm:text-base sm:leading-8">
+            <p className="mt-5 text-sm leading-8 text-gray-600 sm:text-base">
               If you are looking for a dependable, communicative and financially
               straightforward partner in India, we would like to hear from you.
             </p>
+
+            <div className="mt-7 flex items-center gap-4 border-l-[3px] border-[#D6B342] bg-white p-5">
+              <Handshake size={27} className="shrink-0 text-[#C8102E]" />
+
+              <p className="text-sm font-semibold leading-7 text-[#0B223D]">
+                Strong partnerships start with trust, transparency and
+                dependable communication.
+              </p>
+            </div>
           </div>
 
           <div className="border border-gray-200 bg-white p-7 shadow-sm sm:p-8">
-            <h3 className="text-xl font-bold text-gray-900">
-              What We Look for in a Partner
-            </h3>
+            <div className="flex items-center gap-3 border-b border-gray-100 pb-5">
+              <div className="flex h-11 w-11 items-center justify-center bg-red-50 text-[#C8102E]">
+                <CheckCircle2 size={23} />
+              </div>
 
-            <div className="mt-6 space-y-4">
-              {partnerRequirements.map((item) => (
+              <h3 className="text-xl font-bold text-[#0B223D]">
+                What We Look for in a Partner
+              </h3>
+            </div>
+
+            <div className="mt-6 space-y-5">
+              {partnerRequirements.map((item, index) => (
                 <div key={item} className="flex items-start gap-3">
-                  <CheckCircle2
-                    size={19}
-                    className="mt-1 shrink-0 text-[#C8102E]"
-                  />
+                  <div className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center bg-red-50 text-xs font-bold text-[#C8102E]">
+                    {index + 1}
+                  </div>
 
                   <p className="text-sm leading-7 text-gray-600">{item}</p>
                 </div>
@@ -557,7 +642,7 @@ export default function Partners() {
 
             <Link
               to="/contact"
-              className="mt-7 inline-flex w-full items-center justify-center gap-3 bg-[#C8102E] px-6 py-3.5 text-sm font-bold text-white transition hover:bg-red-700"
+              className="mt-8 inline-flex w-full items-center justify-center gap-3 bg-[#C8102E] px-6 py-3.5 text-sm font-bold text-white transition hover:bg-[#A90D26]"
             >
               Submit a Partnership Enquiry
               <ArrowRight size={17} />
@@ -567,32 +652,36 @@ export default function Partners() {
       </section>
 
       {/* PARTNER TYPES */}
-      <section className="px-5 py-14 sm:px-8">
-        <div className="mx-auto max-w-5xl text-center">
+      <section className="relative overflow-hidden bg-white px-5 py-16 sm:px-8 lg:py-20">
+        <div className="pointer-events-none absolute left-1/2 top-0 h-64 w-64 -translate-x-1/2 rounded-full border border-[#D6B342]/15" />
+
+        <div className="relative mx-auto max-w-5xl text-center">
           <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#C8102E]">
             Partnership Opportunities
           </p>
 
-          <h2 className="mt-3 text-2xl font-extrabold text-gray-900 sm:text-3xl">
+          <h2 className="mt-3 text-2xl font-extrabold tracking-tight text-[#0B223D] sm:text-3xl">
             Let's Build a Stronger Logistics Network
           </h2>
 
-          <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-gray-600">
+          <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-gray-600 sm:text-base">
             We welcome enquiries from service providers and logistics
             professionals interested in building long-term business
             relationships.
           </p>
 
-          <div className="mt-7 flex flex-wrap justify-center gap-2.5">
+          <div className="mt-8 flex flex-wrap justify-center gap-3">
             {partnerTypes.map((type) => (
               <span
                 key={type}
-                className="border border-gray-200 bg-gray-50 px-4 py-2.5 text-xs font-semibold text-gray-700 sm:text-sm"
+                className="border border-gray-200 bg-[#F5F7FA] px-4 py-3 text-xs font-semibold text-[#0B223D] transition hover:border-[#C8102E]/50 hover:bg-red-50 hover:text-[#C8102E] sm:text-sm"
               >
                 {type}
               </span>
             ))}
           </div>
+
+          <div className="mx-auto mt-9 h-1 w-16 bg-[#D6B342]" />
         </div>
       </section>
 
@@ -609,4 +698,3 @@ export default function Partners() {
     </main>
   );
 }
-
