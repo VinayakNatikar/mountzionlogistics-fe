@@ -254,9 +254,7 @@ export default function OurStory() {
                     <Icon size={25} />
                   </div>
 
-                  <span className="mt-5 block text-xs font-bold tracking-widest text-[#C8102E]">
-                    0{index + 1}
-                  </span>
+             
 
                   <h3 className="mt-2 text-lg font-bold text-gray-900">
                     {item.title}
@@ -370,10 +368,7 @@ export default function OurStory() {
           <div className="mt-12 grid gap-7 lg:grid-cols-2">
             {/* VISION */}
             <article className="group relative overflow-hidden border border-gray-200 bg-white p-7 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-[#D6B342] hover:shadow-xl sm:p-10">
-              <div className="absolute -right-5 -top-8 text-[130px] font-black leading-none text-[#0B223D]/[0.035]">
-                01
-              </div>
-
+           
               <div className="relative z-10 flex h-16 w-16 items-center justify-center bg-[#0B223D] text-white transition duration-300 group-hover:bg-[#C8102E]">
                 <Eye size={30} strokeWidth={1.7} />
               </div>
@@ -405,9 +400,7 @@ export default function OurStory() {
 
             {/* MISSION */}
             <article className="group relative overflow-hidden border border-gray-200 bg-white p-7 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-[#D6B342] hover:shadow-xl sm:p-10">
-              <div className="absolute -right-5 -top-8 text-[130px] font-black leading-none text-[#0B223D]/[0.035]">
-                02
-              </div>
+           
 
               <div className="relative z-10 flex h-16 w-16 items-center justify-center bg-[#C8102E] text-white transition duration-300 group-hover:bg-[#0B223D]">
                 <Target size={30} strokeWidth={1.7} />
@@ -465,9 +458,7 @@ export default function OurStory() {
                 />
 
                 <p className="text-sm leading-7 text-gray-600">
-                  <span className="mr-2 font-bold text-gray-900">
-                    0{index + 1}.
-                  </span>
+               
                   {commitment}
                 </p>
               </div>
@@ -500,9 +491,7 @@ export default function OurStory() {
                       <Icon size={24} />
                     </div>
 
-                    <span className="text-3xl font-extrabold text-gray-100">
-                      0{index + 1}
-                    </span>
+               
                   </div>
 
                   <h3 className="mt-5 text-lg font-bold text-gray-900">
@@ -519,86 +508,7 @@ export default function OurStory() {
         </div>
       </section>
 
-      {/* LEADERSHIP */}
-      {/* <section
-        id="leadership"
-        className="scroll-mt-24 px-5 py-16 sm:px-8 lg:py-20"
-      >
-        <div className="mx-auto max-w-7xl">
-          <SectionHeading
-            eyebrow="The People Behind Mount Zion"
-            title="Our Leadership"
-            description="Mount Zion Logistics is led by a Managing Director and a Chief Executive Officer with over a decade each of hands-on logistics and operations experience across India and international markets."
-            align="center"
-          />
-
-          <div className="mt-10 grid items-start gap-6 lg:grid-cols-2">
-            {leaders.map((leader, index) => (
-              <article
-                key={leader.name}
-                className="overflow-hidden border border-gray-200 bg-white shadow-sm transition hover:shadow-lg"
-              >
-                <div className="relative bg-[#181818] p-7 sm:p-8">
-                  <div className="absolute right-0 top-0 h-full w-1 bg-[#C8102E]" />
-
-                  <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
-                    <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full border border-white/20 bg-white/10 text-xl font-extrabold text-white">
-                      {leader.initials}
-                    </div>
-
-                    <div>
-                      <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-red-400">
-                        {index === 0 ? "Leadership" : "Executive Leadership"}
-                      </p>
-
-                      <h3 className="mt-2 text-2xl font-extrabold text-white">
-                        {leader.name}
-                      </h3>
-
-                      <p className="mt-1 text-sm font-medium text-gray-300">
-                        {leader.role}
-                      </p>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="p-6 sm:p-8">
-                  <p className="text-sm font-semibold leading-7 text-gray-900">
-                    {leader.description}
-                  </p>
-
-                  <div className="mt-5 space-y-4 text-sm leading-7 text-gray-600">
-                    {leader.paragraphs.map((paragraph) => (
-                      <p key={paragraph}>{paragraph}</p>
-                    ))}
-                  </div>
-
-                  <div className="mt-7 border-t border-gray-200 pt-6">
-                    <h4 className="text-xs font-extrabold uppercase tracking-wider text-gray-900">
-                      Areas of Expertise
-                    </h4>
-
-                    <div className="mt-4 grid gap-3 sm:grid-cols-2">
-                      {leader.expertise.map((item) => (
-                        <div key={item} className="flex items-start gap-2">
-                          <CheckCircle2
-                            size={15}
-                            className="mt-1 shrink-0 text-[#C8102E]"
-                          />
-
-                          <span className="text-xs leading-5 text-gray-600">
-                            {item}
-                          </span>
-                        </div>
-                      ))}
-                    </div>
-                  </div>
-                </div>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section> */}
+    
 
       {/* LEADERSHIP */}
       <section
@@ -616,10 +526,7 @@ export default function OurStory() {
               </h2>
             </div>
 
-            <p className="max-w-md text-sm leading-7 text-gray-600">
-              Experienced leadership, international industry knowledge and a
-              commitment to building dependable logistics partnerships.
-            </p>
+        
           </div>
           {/* MANAGING DIRECTOR */}
           <div className="grid overflow-hidden bg-[#0B223D] shadow-xl lg:grid-cols-[0.85fr_1.15fr]">
@@ -634,11 +541,7 @@ export default function OurStory() {
 
               <div className="absolute inset-0 bg-gradient-to-t from-[#0B223D]/70 via-transparent to-transparent" />
 
-              <div className="absolute bottom-6 left-6">
-                <span className="inline-block bg-[#C8102E] px-4 py-2 text-[10px] font-bold uppercase tracking-[0.2em] text-white">
-                  Company Leadership
-                </span>
-              </div>
+        
             </div>
 
             {/* CONTENT */}
@@ -691,17 +594,15 @@ export default function OurStory() {
             <div className="relative flex flex-col justify-center overflow-hidden border-b border-white/10 p-7 text-white sm:p-9 md:border-b-0 md:border-r md:border-white/10">
               <div className="absolute right-0 top-0 h-full w-1 bg-[#C8102E]" />
 
-              <div className="absolute -right-5 -top-5 text-[130px] font-black leading-none text-white/[0.035]">
-                02
-              </div>
+          
 
-              <div className="relative z-10 flex h-20 w-20 items-center justify-center rounded-full border border-white/20 bg-white/10 text-2xl font-extrabold text-white">
+              {/* <div className="relative z-10 flex h-20 w-20 items-center justify-center rounded-full border border-white/20 bg-white/10 text-2xl font-extrabold text-white">
                 MN
-              </div>
+              </div> */}
 
-              <p className="relative z-10 mt-6 text-[10px] font-bold uppercase tracking-[0.2em] text-[#D6B342]">
+              {/* <p className="relative z-10 mt-6 text-[10px] font-bold uppercase tracking-[0.2em] text-[#D6B342]">
                 Executive Leadership
-              </p>
+              </p> */}
 
               <h3 className="relative z-10 mt-3 text-2xl font-extrabold">
                 Ms. Nandini

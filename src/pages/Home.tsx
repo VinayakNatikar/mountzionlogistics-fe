@@ -673,24 +673,41 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="mt-10 grid grid-cols-2 border-l border-t border-gray-200 sm:grid-cols-3 lg:grid-cols-5">
-            {industries.map((industry) => {
+          <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-5">
+            {industries.map((industry, index) => {
               const Icon = industry.icon;
 
               return (
                 <div
                   key={industry.name}
-                  className="group flex min-h-[120px] flex-col justify-between border-b border-r border-gray-200 bg-white p-5 transition hover:bg-[#C8102E] sm:p-6"
+                  className="group relative flex min-h-[155px] flex-col justify-between overflow-hidden border border-gray-200 bg-white p-5 transition-all duration-500 hover:-translate-y-1 hover:border-[#C8102E] hover:shadow-[0_12px_30px_rgba(0,0,0,0.07)] sm:p-6"
                 >
-                  <Icon
-                    size={23}
-                    strokeWidth={1.6}
-                    className="text-[#C8102E] transition group-hover:text-white"
-                  />
+                  {/* Number and Icon */}
+                  <div className="flex items-start justify-between">
+                    <div className="flex h-11 w-11 items-center justify-center bg-[#C8102E]/[0.07] transition-all duration-500 group-hover:bg-[#C8102E]">
+                      <Icon
+                        size={23}
+                        strokeWidth={1.6}
+                        className="!text-[#C8102E] transition-all duration-500 group-hover:!text-white"
+                      />
+                    </div>
 
-                  <span className="mt-6 text-xs font-semibold leading-5 text-[#333] transition group-hover:text-white">
-                    {industry.name}
-                  </span>
+                    {/* <span className="text-[11px] font-bold tracking-widest text-gray-300">
+                      {String(index + 1).padStart(2, "0")}
+                    </span> */}
+                  </div>
+
+                  {/* Industry Name */}
+                  <div className="mt-8">
+                    <h3 className="text-sm font-bold leading-5 text-[#333333] transition-colors duration-300 group-hover:text-[#C8102E]">
+                      {industry.name}
+                    </h3>
+
+                    <div className="mt-3 h-[2px] w-7 bg-[#C8102E] transition-all duration-500 group-hover:w-14" />
+                  </div>
+
+                  {/* Decorative background */}
+                  <div className="pointer-events-none absolute -bottom-10 -right-10 h-24 w-24 rounded-full bg-[#C8102E]/[0.035] transition-transform duration-700 group-hover:scale-[2.5]" />
                 </div>
               );
             })}
