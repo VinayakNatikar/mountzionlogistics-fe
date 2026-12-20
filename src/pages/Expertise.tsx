@@ -408,11 +408,11 @@ export default function Expertise() {
             </div>
 
             <div className="grid gap-4 sm:grid-cols-2">
-              {seaFreight.map((item, index) => (
+              {seaFreight.map((item) => (
                 <ServiceCard
                   key={item.title}
                   {...item}
-                  number={`0${index + 1}`}
+                
                 />
               ))}
             </div>
@@ -428,11 +428,11 @@ export default function Expertise() {
         <div className="mx-auto max-w-7xl">
           <div className="grid items-start gap-9 lg:grid-cols-[1.25fr_0.75fr] lg:gap-12">
             <div className="order-2 grid gap-4 sm:grid-cols-2 lg:order-1">
-              {airFreight.map((item, index) => (
+              {airFreight.map((item) => (
                 <ServiceCard
                   key={item.title}
                   {...item}
-                  number={`0${index + 1}`}
+                
                 />
               ))}
             </div>
@@ -740,11 +740,11 @@ export default function Expertise() {
           />
 
           <div className="mt-9 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {supplyChain.map((item, index) => (
+            {supplyChain.map((item) => (
               <ServiceCard
                 key={item.title}
                 {...item}
-                number={`0${index + 1}`}
+             
               />
             ))}
           </div>
@@ -814,13 +814,13 @@ export default function Expertise() {
           />
 
           <div className="mt-9 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {industries.map((industry, index) => (
+            {industries.map((industry) => (
               <ServiceCard
                 key={industry.name}
                 title={industry.name}
                 description={industry.description}
                 icon={industry.icon}
-                number={`0${index + 1}`}
+             
               />
             ))}
           </div>

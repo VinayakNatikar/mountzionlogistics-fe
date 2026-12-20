@@ -481,14 +481,12 @@ export default function Partners() {
           />
 
           <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {tradeLanes.map((lane, index) => (
+            {tradeLanes.map((lane) => (
               <div
                 key={lane.title}
                 className="group relative overflow-hidden border border-gray-200 bg-white p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#C8102E]/50 hover:shadow-lg"
               >
-                <div className="absolute right-5 top-5 text-3xl font-extrabold text-gray-100 transition-colors group-hover:text-red-50">
-                  0{index + 1}
-                </div>
+           
 
                 <div className="relative flex h-11 w-11 items-center justify-center bg-red-50 text-[#C8102E] transition-all group-hover:bg-[#C8102E] group-hover:text-white">
                   <MapPin size={21} />
