@@ -354,20 +354,7 @@ export default function Home() {
         </div>
 
         {/* ANIMATED TRANSPORT TRUCK */}
-        <div className="hero-truck-track" aria-hidden="true">
-          {/* ROAD */}
-          <div className="hero-road">
-            <div className="hero-road-dashes" />
-          </div>
-
-          {/* TRUCK IMAGE */}
-          <img
-            src="/images/logistics-truck.png"
-            alt=""
-            className="hero-truck-image"
-            draggable="false"
-          />
-        </div>
+       
       </section>
 
       {/* TRUST STRIP */}
