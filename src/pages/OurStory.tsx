@@ -515,62 +515,7 @@ export default function OurStory() {
             </div>
           </div>
           {/* MANAGING DIRECTOR */}
-          <div className="grid overflow-hidden bg-[#0B223D] shadow-xl lg:grid-cols-[0.85fr_1.15fr]">
-            {/* IMAGE */}
-            <div className="relative min-h-[350px] overflow-hidden sm:min-h-[480px]">
-              <img
-                src="/images/uttam-shetty.png"
-                alt="Uttam Shetty - Managing Director"
-                className="absolute inset-0 h-full w-full object-cover object-center"
-                loading="lazy"
-              />
-
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0B223D]/70 via-transparent to-transparent" />
-            </div>
-
-            {/* CONTENT */}
-            <div className="flex flex-col justify-center p-7 text-white sm:p-10 lg:p-12">
-              <p className="text-xs font-bold uppercase tracking-[0.25em] text-[#D6B342]">
-                Managing Director
-              </p>
-
-              <h3 className="mt-3 text-3xl font-extrabold sm:text-4xl">
-                Uttam Shetty
-              </h3>
-
-              <div className="mt-5 h-1 w-16 bg-[#C8102E]" />
-
-              <p className="mt-6 text-sm font-semibold leading-7 text-gray-100">
-                {leaders[0].description}
-              </p>
-
-              <div className="mt-5 space-y-3 text-sm leading-7 text-gray-300">
-                {leaders[0].paragraphs.map((paragraph) => (
-                  <p key={paragraph}>{paragraph}</p>
-                ))}
-              </div>
-
-              <div className="mt-8 border-t border-white/15 pt-6">
-                <h4 className="text-xs font-extrabold uppercase tracking-[0.18em] text-[#D6B342]">
-                  Areas of Expertise
-                </h4>
-
-                <div className="mt-5 grid gap-x-5 gap-y-3 sm:grid-cols-2">
-                  {leaders[0].expertise.map((item) => (
-                    <div key={item} className="flex items-start gap-2">
-                      <CheckCircle2
-                        size={16}
-                        className="mt-1 shrink-0 text-[#D6B342]"
-                      />
-                      <span className="text-xs leading-5 text-gray-200">
-                        {item}
-                      </span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </div>
+      
 
           {/* CEO PROFILE */}
           <div className="mt-8 grid overflow-hidden bg-[#0B223D] shadow-xl md:grid-cols-[260px_1fr]">
