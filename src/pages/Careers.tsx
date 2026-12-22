@@ -189,7 +189,7 @@ export default function Careers() {
         subtitle="Join a team that takes ownership, communicates clearly and cares about getting every shipment right."
         description="We are a growing international freight forwarding company looking for people who want to learn, take responsibility and grow with the business."
         breadcrumb="Join Our Team"
-        image="/images/logistics-careers.jpg"
+        image="/images/careers.png"
       />
 
       {/* INTRODUCTION */}

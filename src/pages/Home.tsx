@@ -188,55 +188,46 @@ export default function Home() {
     <main className="overflow-hidden bg-white text-[#252525]">
       {/* HERO */}
 
-      <section className="relative min-h-[540px] overflow-hidden bg-[#0B223D] sm:min-h-[590px] lg:min-h-[650px]">
-        {/* RIGHT SIDE BUILDING IMAGE */}
+      <section className="relative flex min-h-[500px] items-center overflow-hidden bg-[#263238] sm:min-h-[540px] lg:min-h-[570px]">
+        {/* HERO BACKGROUND */}
         <div
-          className="absolute inset-y-0 right-0 w-full lg:w-[65%]"
+          className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: "url('/images/logistics-hero.png')",
-            backgroundSize: "cover",
-            backgroundPosition: "70% center",
+            backgroundImage: "url('/images/logistics-hero.jpg')",
           }}
         />
 
-        {/* LEFT TO RIGHT GRADIENT */}
-        <div className="absolute inset-0 bg-gradient-to-r from-[#07182B] via-[#07182B]/95 via-40% to-[#07182B]/10" />
-
-        {/* ADDITIONAL IMAGE BLEND */}
-        <div className="absolute inset-y-0 left-0 w-full bg-gradient-to-r from-[#0B223D] via-[#0B223D]/80 to-transparent lg:w-[55%]" />
+        {/* DARK OVERLAY */}
+        <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/45 to-black/5" />
 
         {/* HERO CONTENT */}
-        <div className="relative z-10 mx-auto flex min-h-[540px] max-w-[1440px] items-center px-7 py-20 sm:min-h-[590px] sm:px-10 lg:min-h-[650px] lg:px-16 xl:px-20">
-          {/* LEFT CONTENT */}
-          <div className="w-full max-w-[650px]">
-            {/* BRAND LABEL */}
+        {/* <div className="relative z-10 mx-auto w-full max-w-7xl px-5 pt-20 pb-40 sm:px-8 sm:pb-44 lg:px-10"> */}
+        <div className="relative z-10 mx-auto w-full max-w-7xl px-5 pt-16 pb-16 sm:px-8 sm:py-20 lg:px-10">
+          <div className="max-w-3xl">
             <div className="mb-6 flex items-center gap-3">
-              <span className="h-[2px] w-9 bg-[#C8102E]" />
+              <span className="h-[2px] w-8 bg-[#D97736]" />
               <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-white/80 sm:text-xs">
                 Mount Zion Logistics
               </span>
             </div>
 
-            {/* HEADING */}
-            <h1 className="text-4xl font-bold leading-[1.12] tracking-tight text-white sm:text-5xl lg:text-6xl">
+            <h1 className="max-w-3xl text-4xl font-bold leading-[1.12] tracking-tight text-white sm:text-5xl lg:text-6xl">
               Connecting Business
               <br />
-              Delivering <span className="text-[#C8102E]">Trust</span>
+              Delivering <span className="text-[#D97736]">Trust</span>
             </h1>
 
-            {/* DESCRIPTION */}
-            <p className="mt-6 max-w-xl text-sm leading-7 text-white/85 sm:text-base sm:leading-8">
+            <p className="mt-6 max-w-xl text-sm leading-7 text-white/75 sm:text-base sm:leading-8">
               International freight forwarding and supply chain solutions built
               around reliability, transparency and real industry experience.
               From your first enquiry to final delivery, we keep your cargo
               moving.
             </p>
 
-            {/* BUTTONS */}
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <Link
                 to="/contact"
-                className="group inline-flex items-center justify-center gap-3 bg-[#C8102E] px-6 py-3.5 text-xs font-bold text-white transition hover:bg-white hover:text-[#0B223D]"
+                className="group inline-flex items-center justify-center gap-3 bg-[#D97736] px-6 py-3.5 text-xs font-bold text-white transition hover:bg-white hover:text-[#263238]"
               >
                 Get a Free Quote
                 <ArrowUpRight
@@ -247,18 +238,17 @@ export default function Home() {
 
               <Link
                 to="/expertise"
-                className="inline-flex items-center justify-center gap-3 border border-white/50 px-6 py-3.5 text-xs font-bold text-white transition hover:border-white hover:bg-white hover:text-[#0B223D]"
+                className="inline-flex items-center justify-center gap-3 border border-white/50 px-6 py-3.5 text-xs font-bold text-white transition hover:border-white hover:bg-white hover:text-[#263238]"
               >
                 Explore Our Services
                 <ArrowRight size={16} />
               </Link>
             </div>
 
-            {/* STATISTICS */}
-            <div className="mt-10 grid max-w-lg grid-cols-3 border-t border-white/25 pt-6 sm:mt-12">
+            <div className="mt-12 grid max-w-lg grid-cols-3 border-t border-white/25 pt-6">
               <div>
                 <p className="text-2xl font-bold text-white sm:text-3xl">12+</p>
-                <p className="mt-1.5 text-[9px] font-semibold uppercase tracking-wider text-white/70 sm:text-[10px]">
+                <p className="mt-1.5 text-[9px] font-semibold uppercase tracking-wider text-white/60 sm:text-[10px]">
                   Years Experience
                 </p>
               </div>
@@ -267,20 +257,22 @@ export default function Home() {
                 <p className="text-2xl font-bold text-white sm:text-3xl">
                   5,000+
                 </p>
-                <p className="mt-1.5 text-[9px] font-semibold uppercase tracking-wider text-white/70 sm:text-[10px]">
+                <p className="mt-1.5 text-[9px] font-semibold uppercase tracking-wider text-white/60 sm:text-[10px]">
                   Shipments
                 </p>
               </div>
 
               <div className="border-l border-white/25 pl-4 sm:pl-7">
                 <p className="text-2xl font-bold text-white sm:text-3xl">20+</p>
-                <p className="mt-1.5 text-[9px] font-semibold uppercase tracking-wider text-white/70 sm:text-[10px]">
+                <p className="mt-1.5 text-[9px] font-semibold uppercase tracking-wider text-white/60 sm:text-[10px]">
                   Countries
                 </p>
               </div>
             </div>
           </div>
         </div>
+
+        {/* ANIMATED TRANSPORT TRUCK */}
       </section>
 
       {/* TRUST STRIP */}

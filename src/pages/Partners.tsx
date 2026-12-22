@@ -174,7 +174,7 @@ export default function Partners() {
         title="Our Partners & Network"
         subtitle="No freight forwarder moves cargo alone. Our reliability rests on a carefully built network of carriers, airlines, overseas agents and licensed brokers — and on the customers who keep coming back."
         breadcrumb="Our Partners"
-        image="/images/logistics-partners.jpg"
+        image="/images/partner.png"
       />
 
       {/* INTRODUCTION */}
