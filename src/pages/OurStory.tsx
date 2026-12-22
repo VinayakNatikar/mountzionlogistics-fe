@@ -515,64 +515,43 @@ export default function OurStory() {
             </div>
           </div>
           {/* MANAGING DIRECTOR */}
-      
 
           {/* CEO PROFILE */}
-          <div className="mt-8 grid overflow-hidden bg-[#0B223D] shadow-xl md:grid-cols-[260px_1fr]">
-            {/* CEO INTRODUCTION */}
-            <div className="relative flex flex-col justify-center overflow-hidden border-b border-white/10 p-7 text-white sm:p-9 md:border-b-0 md:border-r md:border-white/10">
-              <div className="absolute right-0 top-0 h-full w-1 bg-[#C8102E]" />
 
-              {/* <div className="relative z-10 flex h-20 w-20 items-center justify-center rounded-full border border-white/20 bg-white/10 text-2xl font-extrabold text-white">
-                MN
-              </div> */}
+          <div className="relative mt-6 overflow-hidden bg-[#0B223D] px-5 py-8 shadow-xl sm:px-10 sm:py-10">
+            <div className="absolute left-1/2 top-0 h-1 w-16 -translate-x-1/2 bg-[#C8102E]" />
 
-              {/* <p className="relative z-10 mt-6 text-[10px] font-bold uppercase tracking-[0.2em] text-[#D6B342]">
-                Executive Leadership
-              </p> */}
-
-              <h3 className="relative z-10 mt-3 text-2xl font-extrabold">
-                Ms. Nandini
-              </h3>
-
-              <p className="relative z-10 mt-2 text-sm text-gray-300">
-                Chief Executive Officer (CEO)
+            <div className="relative mx-auto max-w-5xl text-center">
+              <p className="mb-2 text-4xl font-serif leading-none text-[#D6B342]">
+                “
               </p>
 
-              <div className="relative z-10 mt-6 h-1 w-12 bg-[#C8102E]" />
-            </div>
-
-            {/* CEO DETAILS */}
-            <div className="p-7 text-white sm:p-9 lg:p-10">
-              <p className="text-sm font-semibold leading-7 text-gray-100">
+              <p className="text-sm font-medium italic leading-7 text-gray-100 sm:text-base sm:leading-8 lg:text-lg">
                 {leaders[1].description}
               </p>
 
-              <div className="mt-5 space-y-3 text-sm leading-7 text-gray-300">
-                {leaders[1].paragraphs.map((paragraph) => (
-                  <p key={paragraph}>{paragraph}</p>
-                ))}
-              </div>
-
-              <div className="mt-8 border-t border-white/15 pt-6">
-                <h4 className="text-xs font-extrabold uppercase tracking-[0.18em] text-[#D6B342]">
-                  Areas of Expertise
-                </h4>
-
-                <div className="mt-5 grid gap-x-6 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
-                  {leaders[1].expertise.map((item) => (
-                    <div key={item} className="flex items-start gap-2">
-                      <CheckCircle2
-                        size={16}
-                        className="mt-1 shrink-0 text-[#D6B342]"
-                      />
-                      <span className="text-xs leading-5 text-gray-200">
-                        {item}
-                      </span>
-                    </div>
+              {leaders[1].paragraphs.length > 0 && (
+                <div className="mt-3 space-y-2">
+                  {leaders[1].paragraphs.map((paragraph) => (
+                    <p
+                      key={paragraph}
+                      className="text-sm italic leading-6 text-gray-300"
+                    >
+                      {paragraph}
+                    </p>
                   ))}
                 </div>
-              </div>
+              )}
+
+              <h3 className="mt-5 text-lg font-extrabold uppercase tracking-wider text-white sm:text-xl">
+                Ms. Nandini
+              </h3>
+
+              <p className="mt-1 text-xs italic text-gray-300 sm:text-sm">
+                Chief Executive Officer (CEO)
+              </p>
+
+              <div className="mx-auto mt-4 h-[2px] w-12 bg-[#C8102E]" />
             </div>
           </div>
         </div>
