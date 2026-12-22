@@ -319,7 +319,7 @@ export default function Expertise() {
         title="Our Expertise"
         subtitle="End-to-end freight forwarding by sea and air — 5,000+ shipments handled across 20+ countries, planned, documented and delivered by people who have done it for over a decade."
         breadcrumb="Our Expertise"
-        image="/images/logistics-expertise.jpg"
+        image="/images/logistics-expertise-banner.jpg"
       />
 
       {/* INTRODUCTION */}
@@ -409,11 +409,7 @@ export default function Expertise() {
 
             <div className="grid gap-4 sm:grid-cols-2">
               {seaFreight.map((item) => (
-                <ServiceCard
-                  key={item.title}
-                  {...item}
-                
-                />
+                <ServiceCard key={item.title} {...item} />
               ))}
             </div>
           </div>
@@ -429,11 +425,7 @@ export default function Expertise() {
           <div className="grid items-start gap-9 lg:grid-cols-[1.25fr_0.75fr] lg:gap-12">
             <div className="order-2 grid gap-4 sm:grid-cols-2 lg:order-1">
               {airFreight.map((item) => (
-                <ServiceCard
-                  key={item.title}
-                  {...item}
-                
-                />
+                <ServiceCard key={item.title} {...item} />
               ))}
             </div>
 
@@ -613,119 +605,111 @@ export default function Expertise() {
         </div>
       </section> */}
 
-      
+      <section
+        id="customs"
+        className="scroll-mt-24 relative overflow-hidden bg-[#F5F7FA] px-5 py-16 sm:px-8 lg:py-20"
+      >
+        <div className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full border border-[#0B223D]/[0.05]" />
 
-<section
-  id="customs"
-  className="scroll-mt-24 relative overflow-hidden bg-[#F5F7FA] px-5 py-16 sm:px-8 lg:py-20"
->
-  <div className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full border border-[#0B223D]/[0.05]" />
-
-  <div className="relative mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14">
-
-    {/* LEFT CONTENT */}
-    <div>
-      <div className="flex h-14 w-14 items-center justify-center bg-[#0B223D] text-white shadow-sm">
-        <FileCheck size={27} />
-      </div>
-
-      <div className="mt-6">
-        <p className="flex items-center gap-3 text-[10px] font-bold uppercase tracking-[0.18em] text-[#C8102E] sm:text-xs">
-          <span className="h-[2px] w-7 bg-[#C8102E]" />
-          05 / Compliance & Documentation
-        </p>
-      </div>
-
-      <h2 className="mt-4 max-w-xl text-3xl font-extrabold leading-tight tracking-tight text-[#0B223D] sm:text-4xl lg:text-[42px]">
-        Customs Clearance and Documentation
-      </h2>
-
-      <p className="mt-6 text-sm leading-8 text-gray-600 sm:text-base">
-        Customs is where good shipments go wrong. We handle customs
-        clearance and documentation at origin and destination through
-        licensed customs brokers, and make sure the paperwork reaching
-        them is complete, consistent and correct — matching invoice
-        values, accurate HS classification and the right certificates
-        attached.
-      </p>
-
-      <p className="mt-4 text-sm leading-8 text-gray-600 sm:text-base">
-        Getting that right is one of the most effective ways to avoid
-        detention charges, examinations and delays.
-      </p>
-
-      {/* COMPLIANCE NOTE */}
-      <div className="mt-7 flex gap-4 border-l-[3px] border-[#C8102E] bg-white p-5 shadow-sm sm:p-6">
-        <ShieldCheck
-          size={23}
-          className="mt-1 shrink-0 text-[#C8102E]"
-        />
-
-        <p className="text-sm leading-7 text-gray-600">
-          Customs clearance is executed through licensed customs broker
-          partners where applicable. We coordinate the documentation
-          and clearance process with the relevant parties.
-        </p>
-      </div>
-    </div>
-
-    {/* RIGHT CONTENT */}
-    <div className="relative">
-      <div className="absolute -bottom-3 -right-3 h-full w-full border border-[#D6B342]/50" />
-
-      <div className="relative border border-gray-200 bg-white p-6 shadow-lg sm:p-9">
-
-        {/* CARD HEADER */}
-        <div className="flex items-center justify-between gap-3 border-b border-gray-100 pb-6">
+        <div className="relative mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14">
+          {/* LEFT CONTENT */}
           <div>
-            <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#C8102E]">
-              Our Capabilities
+            <div className="flex h-14 w-14 items-center justify-center bg-[#0B223D] text-white shadow-sm">
+              <FileCheck size={27} />
+            </div>
+
+            <div className="mt-6">
+              <p className="flex items-center gap-3 text-[10px] font-bold uppercase tracking-[0.18em] text-[#C8102E] sm:text-xs">
+                <span className="h-[2px] w-7 bg-[#C8102E]" />
+                05 / Compliance & Documentation
+              </p>
+            </div>
+
+            <h2 className="mt-4 max-w-xl text-3xl font-extrabold leading-tight tracking-tight text-[#0B223D] sm:text-4xl lg:text-[42px]">
+              Customs Clearance and Documentation
+            </h2>
+
+            <p className="mt-6 text-sm leading-8 text-gray-600 sm:text-base">
+              Customs is where good shipments go wrong. We handle customs
+              clearance and documentation at origin and destination through
+              licensed customs brokers, and make sure the paperwork reaching
+              them is complete, consistent and correct — matching invoice
+              values, accurate HS classification and the right certificates
+              attached.
             </p>
 
-            <h3 className="mt-2 text-xl font-extrabold text-[#0B223D] sm:text-2xl">
-              Customs Support
-            </h3>
+            <p className="mt-4 text-sm leading-8 text-gray-600 sm:text-base">
+              Getting that right is one of the most effective ways to avoid
+              detention charges, examinations and delays.
+            </p>
+
+            {/* COMPLIANCE NOTE */}
+            <div className="mt-7 flex gap-4 border-l-[3px] border-[#C8102E] bg-white p-5 shadow-sm sm:p-6">
+              <ShieldCheck size={23} className="mt-1 shrink-0 text-[#C8102E]" />
+
+              <p className="text-sm leading-7 text-gray-600">
+                Customs clearance is executed through licensed customs broker
+                partners where applicable. We coordinate the documentation and
+                clearance process with the relevant parties.
+              </p>
+            </div>
           </div>
 
-          <div className="flex h-12 w-12 shrink-0 items-center justify-center bg-red-50 text-[#C8102E]">
-            <FileCheck size={25} />
-          </div>
-        </div>
+          {/* RIGHT CONTENT */}
+          <div className="relative">
+            <div className="absolute -bottom-3 -right-3 h-full w-full border border-[#D6B342]/50" />
 
-        {/* SERVICE LIST */}
-        <div className="mt-7 space-y-5">
-          {customsServices.map((item, index) => (
-            <div
-              key={index}
-              className="group flex items-start gap-4 border-b border-gray-100 pb-5 last:border-0 last:pb-0"
-            >
-              <div className="flex h-8 w-8 shrink-0 items-center justify-center bg-red-50 text-[#C8102E] transition duration-300 group-hover:bg-[#C8102E] group-hover:text-white">
-                <CheckCircle2 size={17} />
+            <div className="relative border border-gray-200 bg-white p-6 shadow-lg sm:p-9">
+              {/* CARD HEADER */}
+              <div className="flex items-center justify-between gap-3 border-b border-gray-100 pb-6">
+                <div>
+                  <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#C8102E]">
+                    Our Capabilities
+                  </p>
+
+                  <h3 className="mt-2 text-xl font-extrabold text-[#0B223D] sm:text-2xl">
+                    Customs Support
+                  </h3>
+                </div>
+
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center bg-red-50 text-[#C8102E]">
+                  <FileCheck size={25} />
+                </div>
               </div>
 
-              <div className="flex-1">
-                <p className="text-sm font-medium leading-7 text-gray-700">
-                  {item}
-                </p>
+              {/* SERVICE LIST */}
+              <div className="mt-7 space-y-5">
+                {customsServices.map((item, index) => (
+                  <div
+                    key={index}
+                    className="group flex items-start gap-4 border-b border-gray-100 pb-5 last:border-0 last:pb-0"
+                  >
+                    <div className="flex h-8 w-8 shrink-0 items-center justify-center bg-red-50 text-[#C8102E] transition duration-300 group-hover:bg-[#C8102E] group-hover:text-white">
+                      <CheckCircle2 size={17} />
+                    </div>
+
+                    <div className="flex-1">
+                      <p className="text-sm font-medium leading-7 text-gray-700">
+                        {item}
+                      </p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+
+              {/* BOTTOM LABEL */}
+              <div className="mt-8 flex items-center gap-3 border-t border-gray-100 pt-6">
+                <Globe2 size={20} className="text-[#C8102E]" />
+
+                <span className="text-xs font-bold uppercase tracking-wider text-[#0B223D]">
+                  Reliable Global Trade Support
+                </span>
               </div>
             </div>
-          ))}
+          </div>
         </div>
+      </section>
 
-        {/* BOTTOM LABEL */}
-        <div className="mt-8 flex items-center gap-3 border-t border-gray-100 pt-6">
-          <Globe2 size={20} className="text-[#C8102E]" />
-
-          <span className="text-xs font-bold uppercase tracking-wider text-[#0B223D]">
-            Reliable Global Trade Support
-          </span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-      
       {/* SUPPLY CHAIN */}
       <section
         id="supply-chain"
@@ -741,11 +725,7 @@ export default function Expertise() {
 
           <div className="mt-9 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {supplyChain.map((item) => (
-              <ServiceCard
-                key={item.title}
-                {...item}
-             
-              />
+              <ServiceCard key={item.title} {...item} />
             ))}
           </div>
         </div>
@@ -820,7 +800,6 @@ export default function Expertise() {
                 title={industry.name}
                 description={industry.description}
                 icon={industry.icon}
-             
               />
             ))}
           </div>

@@ -25,7 +25,7 @@ export default function PageHero({
       />
 
       {/* Image Overlay */}
-      <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/65 to-black/35" />
+      <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/45 to-black/15" />
 
       {/* Subtle Red Accent */}
       <div className="absolute bottom-0 left-0 h-[3px] w-20 bg-[#C8102E] sm:w-28" />

@@ -150,7 +150,7 @@ export default function OurStory() {
         title="Our Story"
         subtitle="Built on experience. Driven by relationships. Measured by the shipments we get right."
         breadcrumb="Our Story"
-        image="/images/logistics-about.jpg"
+        image="/images/our-story-hero-banner.jpg"
       />
 
       {/* COMPANY STORY */}
