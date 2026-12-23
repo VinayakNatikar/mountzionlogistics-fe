@@ -69,6 +69,20 @@ const benefitsOffered = [
 
 const positions = [
   {
+    title: "HR Executive",
+    experience: "1–3 years",
+    description:
+      "Support day-to-day human resources activities, including recruitment, candidate coordination, employee onboarding, attendance management, employee records and HR administration.",
+    requirements: [
+      "Experience in HR, recruitment or personnel administration.",
+      "Good communication and interpersonal skills.",
+      "Ability to coordinate interviews and manage candidate follow-ups.",
+      "Knowledge of employee documentation, attendance and leave management.",
+      "Basic knowledge of HR policies and employment procedures.",
+      "Proficiency in MS Office and HR-related software is an advantage.",
+    ],
+  },
+  {
     title: "Freight Forwarding Executive – Operations",
     experience: "1–3 years",
     description:
@@ -185,7 +199,7 @@ export default function Careers() {
   return (
     <main className="bg-white">
       <PageHero
-        title="Build Your Career in Global Logistics"
+        title="Build Your Career in Mount Zion Logistics"
         subtitle="Join a team that takes ownership, communicates clearly and cares about getting every shipment right."
         description="We are a growing international freight forwarding company looking for people who want to learn, take responsibility and grow with the business."
         breadcrumb="Join Our Team"
@@ -466,8 +480,11 @@ export default function Careers() {
                       </p>
                     </div>
 
+                    {/* ONLY REQUIRED CHANGE: OPEN GMAIL WITH JOB TITLE */}
                     <a
-                      href={`mailto:${applicationEmail}?subject=${subject}`}
+                      href={`https://mail.google.com/mail/?view=cm&fs=1&to=${applicationEmail}&su=${subject}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="inline-flex shrink-0 items-center justify-center gap-2 bg-[#C8102E] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#A50D25]"
                     >
                       Apply Now
@@ -578,9 +595,11 @@ export default function Careers() {
             </p>
 
             <a
-              href={`mailto:${applicationEmail}?subject=${encodeURIComponent(
+              href={`https://mail.google.com/mail/?view=cm&fs=1&to=${applicationEmail}&su=${encodeURIComponent(
                 "Career Application – Mount Zion Logistics",
               )}`}
+              target="_blank"
+              rel="noopener noreferrer"
               className="mt-7 inline-flex items-center justify-center gap-3 bg-[#C8102E] px-7 py-3.5 text-sm font-bold text-white shadow-sm transition hover:-translate-y-0.5 hover:bg-[#A50D25] hover:shadow-md"
             >
               <Send size={16} />
