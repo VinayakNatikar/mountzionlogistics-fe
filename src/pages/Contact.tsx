@@ -107,13 +107,13 @@ export default function Contact() {
     setSubmitted(false);
   };
 
-  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
-    event.preventDefault();
+const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
+  event.preventDefault();
 
-    const subject = encodeURIComponent(`Shipment Enquiry - ${form.service}`);
+  const subject = encodeURIComponent(`Shipment Enquiry - ${form.service}`);
 
-    const body = encodeURIComponent(
-      `SHIPMENT ENQUIRY
+  const body = encodeURIComponent(
+    `SHIPMENT ENQUIRY
 
 Full Name: ${form.fullName}
 Company Name: ${form.companyName}
@@ -140,13 +140,18 @@ Additional Message:
 ${form.message || "None"}
 
 Consent to be contacted: Yes`,
-    );
+  );
 
-    window.location.href = `mailto:info@mountzionlogistics.com?subject=${subject}&body=${body}`;
+  const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=info@mountzionlogistics.com&su=${subject}&body=${body}`;
 
-    setSubmitted(true);
-  };
+  window.open(gmailUrl, "_blank", "noopener,noreferrer");
 
+  // Clear all previously entered form data
+  setForm(initialForm);
+
+  // Reset submission message
+  setSubmitted(false);
+};
   return (
     <main className="bg-white">
       <PageHero
@@ -292,9 +297,7 @@ Consent to be contacted: Yes`,
             </div>
 
             <div className="mt-8 border-l-4 border-[#D6B342] bg-[#F5F7FA] p-5">
-              <p className="text-sm font-bold text-[#0B223D]">
-                Prefer email?
-              </p>
+              <p className="text-sm font-bold text-[#0B223D]">Prefer email?</p>
 
               <a
                 href="mailto:info@mountzionlogistics.com"
@@ -546,7 +549,8 @@ Consent to be contacted: Yes`,
                   />
 
                   <span className="text-sm leading-6 text-gray-600">
-                    I agree to be contacted by Mount Zion Logistics regarding my enquiry and shipment requirements. *
+                    I agree to be contacted by Mount Zion Logistics regarding my
+                    enquiry and shipment requirements. *
                   </span>
                 </label>
               </div>
@@ -644,7 +648,9 @@ Consent to be contacted: Yes`,
             </p>
 
             <a
-              href="mailto:info@mountzionlogistics.com"
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=info@mountzionlogistics.com"
+              target="_blank"
+              rel="noopener noreferrer"
               className="mt-7 inline-flex items-center gap-3 bg-[#C8102E] px-7 py-3.5 text-sm font-bold text-white shadow-sm transition hover:-translate-y-0.5 hover:bg-[#A50D25] hover:shadow-md"
             >
               <Mail size={17} />

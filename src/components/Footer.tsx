@@ -167,9 +167,8 @@ export default function Footer() {
           </div>
         </div>
       </div>
-
       {/* Bottom Footer */}
-      <div className="border-t border-white/10">
+      {/* <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-7xl flex-col gap-3 px-5 py-5 text-xs text-white/45 sm:px-8 md:flex-row md:items-center md:justify-between lg:px-10">
           <p>
             © {new Date().getFullYear()} Mount Zion Logistics.
@@ -186,7 +185,40 @@ export default function Footer() {
             </Link>
           </div>
         </div>
+      </div> */}
+    
+      {/* Bottom Footer */}
+      <div className="border-t border-white/10">
+        <div className="mx-auto flex max-w-7xl flex-col gap-3 px-5 py-5 text-xs text-white/45 sm:px-8 md:flex-row md:items-center md:justify-between lg:px-10">
+          <p>
+            © {new Date().getFullYear()} Mount Zion Logistics. All rights
+            reserved.
+          </p>
+
+          <div className="flex flex-wrap gap-x-5 gap-y-2">
+            <Link to="/privacy-policy" className="transition hover:text-white">
+              Privacy Policy
+            </Link>
+
+            <Link to="/terms" className="transition hover:text-white">
+              Terms & Conditions
+            </Link>
+          </div>
+
+          <p className="text-xs text-white/45">
+            Designed & Developed by{" "}
+            <a
+              href="https://thundergrowtech.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-white/70 transition hover:text-[#D6B342]"
+            >
+              Thundergrow Technologies
+            </a>
+          </p>
+        </div>
       </div>
+    
     </footer>
   );
 }

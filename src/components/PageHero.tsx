@@ -71,7 +71,7 @@ export default function PageHero({
           {/* CTA */}
           <Link
             to="/contact"
-            className="group mt-7 inline-flex items-center gap-4 border border-white/35 bg-white px-5 py-3 text-[11px] font-bold uppercase tracking-[0.12em] text-[#222222] transition-all duration-300 hover:border-[#C8102E] hover:bg-[#C8102E] hover:text-white"
+            className="group mt-7 inline-flex items-center gap-4 border border-white/35 bg-white px-5 py-3 text-[11px] font-bold uppercase tracking-[0.12em] text-[#222222] transition-all duration-300 hover:border-[#C8102E] hover:bg-[#C8102E] hover:text-black"
           >
             Get In Touch
             <ArrowUpRight
