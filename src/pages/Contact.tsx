@@ -158,7 +158,7 @@ Consent to be contacted: Yes`,
         title="Get in Touch"
         subtitle="Have a shipment to move or a logistics requirement to discuss? Share your details with us and our team will help you find the right solution."
         breadcrumb="Contact"
-        image="/images/logistics-contact.jpg"
+        image="/images/logistics-contact.png"
       />
 
       {/* INTRODUCTION */}
