@@ -17,13 +17,17 @@ export default function PageHero({
   breadcrumb,
 }: PageHeroProps) {
   return (
-    <section className="relative flex min-h-[290px] items-center overflow-hidden bg-[#171717] sm:min-h-[330px] lg:min-h-[370px]">
+    // <section className="relative flex min-h-[290px] items-center overflow-hidden bg-[#171717] sm:min-h-[330px] lg:min-h-[370px]">
+    <section className="relative flex min-h-[360px] items-center overflow-hidden bg-[#171717] sm:min-h-[420px] lg:min-h-[480px]">
       {/* Background Image */}
-      <div
+      {/* <div
         className="absolute inset-0 scale-[1.02] bg-cover bg-center"
         style={{ backgroundImage: `url(${image})` }}
+      /> */}
+      <div
+        className="absolute inset-0 bg-cover bg-top"
+        style={{ backgroundImage: `url(${image})` }}
       />
-
       {/* Image Overlay */}
       <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/45 to-black/15" />
 
