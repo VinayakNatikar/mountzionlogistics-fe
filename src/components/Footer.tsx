@@ -128,7 +128,7 @@ export default function Footer() {
               <div className="flex items-start gap-3">
                 <MapPin size={17} className="mt-0.5 shrink-0 text-[#C8102E]" />
                 <p className="text-sm leading-6 text-white/60">
-                  No. 104, Shanubhoganahalli,
+                  No. 104, SB Halli,
                   <br />
                   Bannerghatta, Bangalore,
                   <br />
