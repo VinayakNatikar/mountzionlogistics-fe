@@ -209,7 +209,7 @@ Consent to be contacted: Yes`,
             <h3 className="mt-5 font-bold text-[#0B223D]">Our Location</h3>
 
             <p className="mt-2 text-sm leading-6 text-gray-600">
-              No. 104, Shanubhoganahalli,
+              No. 104, SB Halli,
               <br />
               Bannerghatta, Bangalore,
               <br />
